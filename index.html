@@ -1,0 +1,2037 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trinity Computer Lab | Laptops, Gaming Consoles, Accessories & Repairs in Ghana</title>
+    <meta name="description" content="Shop tested laptops, MacBooks, PS5/PS4/Xbox consoles, genuine chargers, and accessories with Pay on Delivery and Same-Day Campus Repairs in Gomoa East, Ghana.">
+
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Tailwind Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+                    },
+                    colors: {
+                        canvas: '#F5F5F7',
+                        navy: {
+                            950: '#090E1A',
+                            900: '#0F172A',
+                            800: '#1E293B',
+                            700: '#334155',
+                        },
+                        retail: {
+                            50: '#FFF7ED',
+                            100: '#FFEDD5',
+                            500: '#F97316',
+                            600: '#EA580C',
+                            700: '#C2410C',
+                        },
+                        whatsapp: {
+                            50: '#ECFDF5',
+                            100: '#D1FAE5',
+                            500: '#10B981',
+                            600: '#059669',
+                        }
+                    },
+                    boxShadow: {
+                        'store': '0 2px 10px rgba(15, 23, 42, 0.04)',
+                        'card-hover': '0 12px 28px -6px rgba(15, 23, 42, 0.10)',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-canvas text-navy-900 font-sans antialiased selection:bg-retail-500 selection:text-white">
+
+    <!-- =====================================================================
+         1. TOP UTILITY & TRUST STRIP (FRANKO / JUMIA STYLE)
+    ====================================================================== -->
+    <div class="bg-navy-950 text-slate-200 text-xs border-b border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 flex flex-wrap items-center justify-between gap-2">
+            <!-- Left Trust Highlights -->
+            <div class="flex items-center gap-4 sm:gap-6">
+                <span class="inline-flex items-center gap-1.5 font-medium text-white">
+                    <svg class="w-3.5 h-3.5 text-retail-500 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                    </svg>
+                    Pay on Delivery Available
+                </span>
+                <span class="hidden md:inline-flex items-center gap-1.5 text-slate-300">
+                    <svg class="w-3.5 h-3.5 text-retail-500 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                    </svg>
+                    Same-Day Campus &amp; Local Delivery
+                </span>
+                <span class="hidden lg:inline-flex items-center gap-1.5 text-slate-300">
+                    <svg class="w-3.5 h-3.5 text-whatsapp-500 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/>
+                    </svg>
+                    Tested &amp; Authentic Warranty
+                </span>
+            </div>
+
+            <!-- Right Helpline & Quick Repair Link -->
+            <div class="flex items-center gap-4 ml-auto sm:ml-0">
+                <button type="button" onclick="openRepairModal()" class="text-retail-500 hover:text-retail-100 font-semibold transition-colors cursor-pointer">
+                    Book a Repair
+                </button>
+                <span class="text-slate-600">|</span>
+                <button type="button" onclick="openDirectWhatsApp('Hello Trinity Computer Lab! I need assistance from your store helpline.')"
+                        class="inline-flex items-center gap-1.5 text-whatsapp-500 hover:text-emerald-300 font-semibold transition-colors cursor-pointer">
+                    <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24">
+                        <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+                    </svg>
+                    <span>WhatsApp: +233 59 633 3890</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- =====================================================================
+         2. MAIN E-COMMERCE STICKY HEADER
+    ====================================================================== -->
+    <header class="sticky top-0 z-40 bg-white shadow-store border-b border-slate-200/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3.5">
+            <div class="flex items-center justify-between gap-3 lg:gap-6">
+
+                <!-- Left: Brand Logo -->
+                <a href="#" onclick="resetStoreFilters()" class="flex items-center gap-2.5 shrink-0 group focus:outline-none">
+                    <div class="w-10 h-10 rounded-xl bg-navy-900 group-hover:bg-retail-600 text-white flex items-center justify-center transition-colors shadow-sm">
+                        <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="3" y="4" width="18" height="12" rx="2"/>
+                            <path d="M2 20h20"/>
+                            <path d="M9 10h6"/>
+                            <path d="M12 10v3"/>
+                        </svg>
+                    </div>
+                    <div class="leading-tight">
+                        <span class="block text-base sm:text-lg font-extrabold tracking-tight text-navy-900">TRINITY</span>
+                        <span class="block text-[11px] font-bold tracking-wider uppercase text-retail-600 -mt-0.5">Computer Lab</span>
+                    </div>
+                </a>
+
+                <!-- Center: Prominent Live Search Bar + Category Select (Desktop) -->
+                <form id="header-search-form" class="hidden md:flex flex-1 max-w-2xl items-stretch rounded-xl border-2 border-navy-900/15 focus-within:border-retail-500 bg-canvas overflow-hidden transition-colors">
+                    <select id="header-category-select" aria-label="Search Category"
+                            class="bg-slate-100 text-navy-900 text-xs font-semibold px-3.5 border-r border-slate-200 focus:outline-none cursor-pointer">
+                        <option value="all">All Categories</option>
+                        <option value="laptops">Laptops &amp; MacBooks</option>
+                        <option value="consoles">Gaming Consoles</option>
+                        <option value="controllers">Controllers &amp; Audio</option>
+                        <option value="accessories">Storage &amp; Accessories</option>
+                    </select>
+                    <div class="relative flex-1 flex items-center bg-white">
+                        <svg class="w-4 h-4 text-slate-400 ml-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <circle cx="11" cy="11" r="8"/>
+                            <path stroke-linecap="round" d="M21 21l-4.35-4.35"/>
+                        </svg>
+                        <input type="text" id="header-search-input" placeholder="Search HP EliteBook, PS5, DualSense, SSD, chargers..."
+                               class="w-full px-3 py-2.5 text-sm text-navy-900 placeholder-slate-400 focus:outline-none">
+                        <button type="button" id="clear-search-btn" onclick="clearSearchInput()" class="hidden px-2.5 text-slate-400 hover:text-navy-900" aria-label="Clear search">
+                            &times;
+                        </button>
+                    </div>
+                    <button type="submit" class="bg-retail-500 hover:bg-retail-600 text-white font-bold text-xs uppercase tracking-wider px-5 transition-colors cursor-pointer">
+                        Search
+                    </button>
+                </form>
+
+                <!-- Right: Quick Action Controls (Wishlist, Repair Desk, Cart) -->
+                <div class="flex items-center gap-1.5 sm:gap-2.5 shrink-0">
+                    <!-- Repair Desk Quick Button -->
+                    <button type="button" onclick="openRepairModal()"
+                            class="hidden sm:inline-flex items-center gap-2 px-3 py-2 rounded-xl bg-slate-100 hover:bg-navy-900 text-navy-900 hover:text-white text-xs font-bold transition-colors cursor-pointer">
+                        <svg class="w-4 h-4 text-retail-500" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"/>
+                        </svg>
+                        <span>Repair Desk</span>
+                    </button>
+
+                    <!-- Saved / Wishlist Button -->
+                    <button type="button" onclick="toggleWishlistFilter()" id="wishlist-header-btn" title="Saved Items"
+                            class="relative p-2.5 rounded-xl hover:bg-slate-100 text-navy-900 transition-colors cursor-pointer">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                        </svg>
+                        <span id="wishlist-badge" class="absolute -top-0.5 -right-0.5 min-w-[18px] h-[18px] px-1 rounded-full bg-navy-900 text-white text-[10px] font-bold flex items-center justify-center">0</span>
+                    </button>
+
+                    <!-- Shopping Cart Drawer Trigger -->
+                    <button type="button" onclick="openCartDrawer()"
+                            class="relative inline-flex items-center gap-2 px-3.5 py-2.5 rounded-xl bg-navy-900 hover:bg-retail-600 text-white text-xs sm:text-sm font-bold transition-colors shadow-sm cursor-pointer">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z"/>
+                        </svg>
+                        <span class="hidden sm:inline">Cart</span>
+                        <span id="cart-badge" class="min-w-[20px] h-[20px] px-1.5 rounded-full bg-retail-500 text-white text-[11px] font-extrabold flex items-center justify-center">0</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Mobile Search Input Bar -->
+            <div class="mt-3 md:hidden">
+                <div class="flex items-center rounded-xl border border-slate-300 bg-canvas overflow-hidden">
+                    <svg class="w-4 h-4 text-slate-400 ml-3 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <circle cx="11" cy="11" r="8"/>
+                        <path stroke-linecap="round" d="M21 21l-4.35-4.35"/>
+                    </svg>
+                    <input type="text" id="mobile-search-input" placeholder="Search laptops, PS5, controllers, chargers..."
+                           class="w-full px-3 py-2 text-sm bg-transparent text-navy-900 placeholder-slate-400 focus:outline-none">
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-5 pb-16 space-y-8">
+
+        <!-- =====================================================================
+             3. HERO SPLIT-LAYOUT (JUMIA / FRANKO STOREFRONT PATTERN)
+        ====================================================================== -->
+        <section aria-label="Featured Storefront Categories and Promotions" class="grid grid-cols-1 lg:grid-cols-12 gap-4">
+
+            <!-- Left Sidebar Card: Vertical Category Navigation Menu (Desktop) -->
+            <aside class="hidden lg:flex lg:col-span-3 bg-white rounded-2xl border border-slate-200/80 shadow-store p-3 flex-col justify-between">
+                <div>
+                    <div class="px-3 py-2 border-b border-slate-100 mb-1.5 flex items-center justify-between">
+                        <span class="text-xs font-extrabold uppercase tracking-wider text-navy-900">Shop Departments</span>
+                        <span class="text-[11px] font-semibold text-retail-600">Ghana Stock</span>
+                    </div>
+                    <ul class="space-y-1 text-sm">
+                        <li>
+                            <button type="button" onclick="selectDepartment('laptops')" class="w-full flex items-center justify-between px-3 py-2.5 rounded-xl text-slate-700 hover:bg-retail-50 hover:text-retail-600 font-medium transition-colors cursor-pointer">
+                                <span class="flex items-center gap-2.5">
+                                    <svg class="w-4 h-4 text-slate-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M2 20h20"/></svg>
+                                    Laptops &amp; MacBooks
+                                </span>
+                                <span class="text-xs text-slate-400">&rsaquo;</span>
+                            </button>
+                        </li>
+                        <li>
+                            <button type="button" onclick="selectDepartment('consoles')" class="w-full flex items-center justify-between px-3 py-2.5 rounded-xl text-slate-700 hover:bg-retail-50 hover:text-retail-600 font-medium transition-colors cursor-pointer">
+                                <span class="flex items-center gap-2.5">
+                                    <svg class="w-4 h-4 text-slate-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="6" y="3" width="12" height="18" rx="2"/><circle cx="12" cy="14" r="2"/></svg>
+                                    PlayStation &amp; Xbox Consoles
+                                </span>
+                                <span class="text-xs text-slate-400">&rsaquo;</span>
+                            </button>
+                        </li>
+                        <li>
+                            <button type="button" onclick="selectDepartment('controllers')" class="w-full flex items-center justify-between px-3 py-2.5 rounded-xl text-slate-700 hover:bg-retail-50 hover:text-retail-600 font-medium transition-colors cursor-pointer">
+                                <span class="flex items-center gap-2.5">
+                                    <svg class="w-4 h-4 text-slate-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M6 12h4m-2-2v4m7-3h.01M18 13h.01"/><rect x="2" y="6" width="20" height="12" rx="4"/></svg>
+                                    Controllers &amp; Gaming Gear
+                                </span>
+                                <span class="text-xs text-slate-400">&rsaquo;</span>
+                            </button>
+                        </li>
+                        <li>
+                            <button type="button" onclick="selectDepartment('accessories')" class="w-full flex items-center justify-between px-3 py-2.5 rounded-xl text-slate-700 hover:bg-retail-50 hover:text-retail-600 font-medium transition-colors cursor-pointer">
+                                <span class="flex items-center gap-2.5">
+                                    <svg class="w-4 h-4 text-slate-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+                                    Storage &amp; RAM Upgrades
+                                </span>
+                                <span class="text-xs text-slate-400">&rsaquo;</span>
+                            </button>
+                        </li>
+                        <li>
+                            <button type="button" onclick="selectDepartment('accessories')" class="w-full flex items-center justify-between px-3 py-2.5 rounded-xl text-slate-700 hover:bg-retail-50 hover:text-retail-600 font-medium transition-colors cursor-pointer">
+                                <span class="flex items-center gap-2.5">
+                                    <svg class="w-4 h-4 text-slate-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 2v6m0 8v6M4.93 4.93l4.24 4.24m5.66 5.66l4.24 4.24"/></svg>
+                                    Chargers &amp; Accessories
+                                </span>
+                                <span class="text-xs text-slate-400">&rsaquo;</span>
+                            </button>
+                        </li>
+                        <li>
+                            <button type="button" onclick="openRepairModal()" class="w-full flex items-center justify-between px-3 py-2.5 rounded-xl text-navy-900 bg-slate-50 hover:bg-navy-900 hover:text-white font-semibold transition-colors cursor-pointer">
+                                <span class="flex items-center gap-2.5">
+                                    <svg class="w-4 h-4 text-retail-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"/></svg>
+                                    Laptop Repair &amp; OS Setup
+                                </span>
+                                <span class="text-xs">&rsaquo;</span>
+                            </button>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="mt-3 pt-3 border-t border-slate-100 px-3 flex items-center justify-between text-xs text-slate-500">
+                    <span>Gomoa East Campus</span>
+                    <span class="font-semibold text-whatsapp-600">Open Now</span>
+                </div>
+            </aside>
+
+            <!-- Center: Promotional Hero Carousel / Banner -->
+            <div class="lg:col-span-6 relative rounded-2xl overflow-hidden bg-navy-900 text-white shadow-store min-h-[340px] sm:min-h-[380px] flex flex-col justify-between">
+                <!-- Slides Container -->
+                <div id="hero-slides" class="relative flex-1 flex items-center">
+                    <!-- Slide 1 -->
+                    <div class="hero-slide w-full p-6 sm:p-9 grid grid-cols-1 sm:grid-cols-12 gap-6 items-center transition-opacity duration-300">
+                        <div class="sm:col-span-7 space-y-4">
+                            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-retail-500 text-white text-[11px] font-extrabold uppercase tracking-wider">
+                                Campus Tech &amp; Gaming Deals
+                            </span>
+                            <h1 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight leading-tight">
+                                Tested Laptops &amp; MacBooks Ready for Semester.
+                            </h1>
+                            <p class="text-sm text-slate-300 leading-relaxed">
+                                Grade-A HP EliteBooks, Dell Latitudes &amp; MacBook Pros with SSD speed, warranty, and Pay on Delivery.
+                            </p>
+                            <div class="pt-1 flex flex-wrap gap-3">
+                                <button type="button" onclick="selectDepartment('laptops')" class="px-5 py-2.5 rounded-xl bg-retail-500 hover:bg-retail-600 text-white text-xs sm:text-sm font-bold shadow-sm transition-colors cursor-pointer">
+                                    Shop Laptops
+                                </button>
+                                <button type="button" onclick="scrollToSection('flash-deals')" class="px-4 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs sm:text-sm font-semibold transition-colors cursor-pointer">
+                                    View Flash Deals
+                                </button>
+                            </div>
+                        </div>
+                        <div class="sm:col-span-5 flex justify-center">
+                            <svg class="w-44 h-44 sm:w-52 sm:h-52" viewBox="0 0 200 200" fill="none">
+                                <circle cx="100" cy="100" r="82" fill="#1E293B"/>
+                                <rect x="36" y="48" width="128" height="82" rx="8" fill="#0F172A" stroke="#475569" stroke-width="2"/>
+                                <rect x="44" y="56" width="112" height="66" rx="4" fill="#2563EB" fill-opacity="0.25"/>
+                                <rect x="54" y="68" width="52" height="7" rx="3.5" fill="#F97316"/>
+                                <rect x="54" y="81" width="84" height="5" rx="2.5" fill="#94A3B8"/>
+                                <rect x="54" y="91" width="68" height="5" rx="2.5" fill="#94A3B8"/>
+                                <rect x="54" y="104" width="44" height="10" rx="5" fill="#10B981"/>
+                                <path d="M22 130H178L170 139C168.8 140.3 167.2 141 165.4 141H34.6C32.8 141 31.2 140.3 30 139L22 130Z" fill="#CBD5E1"/>
+                            </svg>
+                        </div>
+                    </div>
+
+                    <!-- Slide 2 -->
+                    <div class="hero-slide hidden w-full p-6 sm:p-9 grid grid-cols-1 sm:grid-cols-12 gap-6 items-center transition-opacity duration-300">
+                        <div class="sm:col-span-7 space-y-4">
+                            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-blue-600 text-white text-[11px] font-extrabold uppercase tracking-wider">
+                                Console Gaming Hub
+                            </span>
+                            <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight leading-tight">
+                                PS5, PS4 Pro &amp; Xbox Consoles In Stock.
+                            </h2>
+                            <p class="text-sm text-slate-300 leading-relaxed">
+                                Clean consoles, DualSense &amp; DualShock 4 controllers tested in-store before delivery or campus pickup.
+                            </p>
+                            <div class="pt-1 flex flex-wrap gap-3">
+                                <button type="button" onclick="selectDepartment('consoles')" class="px-5 py-2.5 rounded-xl bg-retail-500 hover:bg-retail-600 text-white text-xs sm:text-sm font-bold shadow-sm transition-colors cursor-pointer">
+                                    Shop Consoles &amp; Pads
+                                </button>
+                            </div>
+                        </div>
+                        <div class="sm:col-span-5 flex justify-center">
+                            <svg class="w-44 h-44 sm:w-52 sm:h-52" viewBox="0 0 200 200" fill="none">
+                                <circle cx="100" cy="100" r="82" fill="#1E293B"/>
+                                <path d="M52 84C52 70 63 60 77 60H123C137 60 148 70 148 84L156 124C158 134 150 142 140 142C133 142 127 138 124 132L116 116H84L76 132C73 138 67 142 60 142C50 142 42 134 44 124L52 84Z" fill="#F8FAFC"/>
+                                <path d="M70 86H86M78 78V94" stroke="#0F172A" stroke-width="4" stroke-linecap="round"/>
+                                <circle cx="122" cy="80" r="4" fill="#10B981"/>
+                                <circle cx="131" cy="89" r="4" fill="#EF4444"/>
+                                <circle cx="113" cy="89" r="4" fill="#EC4899"/>
+                                <circle cx="122" cy="98" r="4" fill="#3B82F6"/>
+                                <circle cx="86" cy="104" r="7" fill="#1E293B"/>
+                                <circle cx="114" cy="104" r="7" fill="#1E293B"/>
+                            </svg>
+                        </div>
+                    </div>
+
+                    <!-- Slide 3 -->
+                    <div class="hero-slide hidden w-full p-6 sm:p-9 grid grid-cols-1 sm:grid-cols-12 gap-6 items-center transition-opacity duration-300">
+                        <div class="sm:col-span-7 space-y-4">
+                            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-whatsapp-500 text-white text-[11px] font-extrabold uppercase tracking-wider">
+                                Same-Day Lab Service
+                            </span>
+                            <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight leading-tight">
+                                Fast Laptop Repairs, SSD Boosts &amp; OS Setup.
+                            </h2>
+                            <p class="text-sm text-slate-300 leading-relaxed">
+                                Screen &amp; battery swaps, Windows/macOS install, and NVMe upgrades right near campus in Gomoa East.
+                            </p>
+                            <div class="pt-1 flex flex-wrap gap-3">
+                                <button type="button" onclick="openRepairModal()" class="px-5 py-2.5 rounded-xl bg-whatsapp-500 hover:bg-whatsapp-600 text-white text-xs sm:text-sm font-bold shadow-sm transition-colors cursor-pointer">
+                                    Book Express Repair
+                                </button>
+                            </div>
+                        </div>
+                        <div class="sm:col-span-5 flex justify-center">
+                            <svg class="w-44 h-44 sm:w-52 sm:h-52" viewBox="0 0 200 200" fill="none">
+                                <circle cx="100" cy="100" r="82" fill="#1E293B"/>
+                                <rect x="58" y="45" width="84" height="110" rx="12" fill="#0F172A" stroke="#10B981" stroke-width="2.5"/>
+                                <path d="M82 100L95 113L120 86" stroke="#10B981" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+                                <rect x="74" y="130" width="52" height="6" rx="3" fill="#475569"/>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Carousel Bottom Controls -->
+                <div class="px-6 sm:px-9 pb-5 flex items-center justify-between">
+                    <div class="flex items-center gap-2" id="hero-dots">
+                        <button type="button" onclick="goToSlide(0)" aria-label="Slide 1" class="hero-dot w-7 h-2 rounded-full bg-retail-500 transition-all cursor-pointer"></button>
+                        <button type="button" onclick="goToSlide(1)" aria-label="Slide 2" class="hero-dot w-2 h-2 rounded-full bg-slate-600 hover:bg-slate-400 transition-all cursor-pointer"></button>
+                        <button type="button" onclick="goToSlide(2)" aria-label="Slide 3" class="hero-dot w-2 h-2 rounded-full bg-slate-600 hover:bg-slate-400 transition-all cursor-pointer"></button>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <button type="button" onclick="prevSlide()" aria-label="Previous slide" class="w-8 h-8 rounded-lg bg-white/10 hover:bg-white/20 flex items-center justify-center text-white transition-colors cursor-pointer">&lsaquo;</button>
+                        <button type="button" onclick="nextSlide()" aria-label="Next slide" class="w-8 h-8 rounded-lg bg-white/10 hover:bg-white/20 flex items-center justify-center text-white transition-colors cursor-pointer">&rsaquo;</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Stack (Desktop & Tablet): Two Compact Promo / Service Cards -->
+            <div class="lg:col-span-3 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-4">
+                <!-- Card 1: Express Repair Desk -->
+                <div class="bg-white rounded-2xl border border-slate-200/80 shadow-store p-5 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center gap-3 mb-3">
+                            <div class="w-10 h-10 rounded-xl bg-retail-50 text-retail-600 flex items-center justify-center shrink-0">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <span class="text-[11px] font-bold uppercase tracking-wider text-retail-600">Lab Service</span>
+                                <h2 class="text-sm font-extrabold text-navy-900">Express Repair Desk</h2>
+                            </div>
+                        </div>
+                        <p class="text-xs text-slate-600 leading-relaxed">
+                            Screen replacements, battery swaps, Windows/macOS install &amp; honest diagnostics.
+                        </p>
+                    </div>
+                    <button type="button" onclick="openRepairModal()"
+                            class="mt-4 w-full py-2.5 px-3 rounded-xl bg-navy-900 hover:bg-retail-600 text-white text-xs font-bold transition-colors cursor-pointer">
+                        Book Diagnostics &rarr;
+                    </button>
+                </div>
+
+                <!-- Card 2: Order via WhatsApp -->
+                <div class="bg-white rounded-2xl border border-slate-200/80 shadow-store p-5 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center gap-3 mb-3">
+                            <div class="w-10 h-10 rounded-xl bg-whatsapp-50 text-whatsapp-600 flex items-center justify-center shrink-0">
+                                <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
+                                    <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <span class="text-[11px] font-bold uppercase tracking-wider text-whatsapp-600">Fast Response</span>
+                                <h2 class="text-sm font-extrabold text-navy-900">Order via WhatsApp</h2>
+                            </div>
+                        </div>
+                        <p class="text-xs text-slate-600 leading-relaxed">
+                            Need live photos, bulk student pricing, or instant delivery confirmation? Chat with us directly.
+                        </p>
+                    </div>
+                    <button type="button" onclick="openDirectWhatsApp('Hello Trinity Computer Lab! I would like to check stock and place an order.')"
+                            class="mt-4 w-full py-2.5 px-3 rounded-xl bg-whatsapp-500 hover:bg-whatsapp-600 text-white text-xs font-bold transition-colors cursor-pointer">
+                        Chat on WhatsApp
+                    </button>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- =====================================================================
+             4. FLASH SALES / TOP DEALS STRIP
+        ====================================================================== -->
+        <section id="flash-deals" class="bg-white rounded-2xl border border-slate-200/80 shadow-store overflow-hidden">
+            <!-- High-Energy Jumia/Franko Flash Deal Header -->
+            <div class="bg-retail-600 text-white px-5 py-3.5 flex flex-wrap items-center justify-between gap-3">
+                <div class="flex items-center gap-2.5">
+                    <span class="w-7 h-7 rounded-lg bg-white/20 flex items-center justify-center">
+                        <svg class="w-4 h-4 text-yellow-200 fill-current" viewBox="0 0 24 24">
+                            <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>
+                        </svg>
+                    </span>
+                    <h2 class="text-base sm:text-lg font-extrabold tracking-tight">Flash Sales &amp; Campus Deals</h2>
+                </div>
+
+                <!-- Live Ticking Countdown Timer -->
+                <div class="flex items-center gap-2 text-xs sm:text-sm font-bold">
+                    <span class="text-retail-100">Ends in:</span>
+                    <span id="flash-timer" class="bg-navy-950/40 px-3 py-1 rounded-lg font-mono tracking-wider">04h : 28m : 15s</span>
+                </div>
+
+                <button type="button" onclick="filterFlashDealsOnly()" class="text-xs sm:text-sm font-bold hover:underline flex items-center gap-1 cursor-pointer">
+                    <span>See All Deals</span>
+                    <span>&rsaquo;</span>
+                </button>
+            </div>
+
+            <!-- Flash Deal Cards Grid -->
+            <div id="flash-deals-grid" class="p-4 sm:p-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                <!-- Populated dynamically via JavaScript -->
+            </div>
+        </section>
+
+        <!-- =====================================================================
+             5. MAIN PRODUCT CATALOG GRID WITH FILTERING & SORTING
+        ====================================================================== -->
+        <section id="catalog-section" class="space-y-5">
+            <!-- Filter, Sort & Stock Controls Bar -->
+            <div class="bg-white rounded-2xl border border-slate-200/80 shadow-store p-4 sm:p-5">
+                <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+                    <!-- Category Filter Pills -->
+                    <div class="flex flex-wrap items-center gap-2" role="tablist" aria-label="Filter Products">
+                        <button type="button" data-cat="all" class="catalog-pill active px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-navy-900 text-white transition-all cursor-pointer">
+                            All Products
+                        </button>
+                        <button type="button" data-cat="laptops" class="catalog-pill px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-canvas text-slate-700 hover:bg-slate-200/70 transition-all cursor-pointer">
+                            Laptops
+                        </button>
+                        <button type="button" data-cat="consoles" class="catalog-pill px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-canvas text-slate-700 hover:bg-slate-200/70 transition-all cursor-pointer">
+                            Gaming Consoles
+                        </button>
+                        <button type="button" data-cat="controllers" class="catalog-pill px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-canvas text-slate-700 hover:bg-slate-200/70 transition-all cursor-pointer">
+                            Controllers &amp; Audio
+                        </button>
+                        <button type="button" data-cat="accessories" class="catalog-pill px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-canvas text-slate-700 hover:bg-slate-200/70 transition-all cursor-pointer">
+                            Accessories &amp; Storage
+                        </button>
+                    </div>
+
+                    <!-- Right Controls: In Stock Toggle + Sort Dropdown -->
+                    <div class="flex flex-wrap items-center gap-3 sm:gap-4">
+                        <label class="inline-flex items-center gap-2 text-xs sm:text-sm font-semibold text-slate-700 cursor-pointer select-none">
+                            <input type="checkbox" id="in-stock-toggle" class="w-4 h-4 rounded border-slate-300 text-retail-600 focus:ring-retail-500">
+                            <span>In Stock Only</span>
+                        </label>
+
+                        <div class="flex items-center gap-2">
+                            <label for="sort-select" class="text-xs font-semibold text-slate-500">Sort by:</label>
+                            <select id="sort-select" class="bg-canvas border border-slate-200 rounded-xl px-3 py-2 text-xs sm:text-sm font-semibold text-navy-900 focus:outline-none focus:border-retail-500 cursor-pointer">
+                                <option value="featured">Featured</option>
+                                <option value="price-asc">Price: Low to High</option>
+                                <option value="price-desc">Price: High to Low</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Active Filter Status Bar -->
+                <div class="mt-3 pt-3 border-t border-slate-100 flex flex-wrap items-center justify-between gap-2 text-xs text-slate-500">
+                    <p id="catalog-result-count">Showing all products</p>
+                    <button type="button" id="reset-filters-link" onclick="resetStoreFilters()" class="hidden text-retail-600 font-bold hover:underline cursor-pointer">
+                        Reset All Filters
+                    </button>
+                </div>
+            </div>
+
+            <!-- Main Product Grid -->
+            <div id="main-product-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
+                <!-- Populated dynamically via JavaScript -->
+            </div>
+
+            <!-- Empty Search State -->
+            <div id="empty-catalog-state" class="hidden bg-white rounded-2xl border border-slate-200/80 p-12 text-center">
+                <div class="w-14 h-14 rounded-2xl bg-slate-100 text-slate-400 flex items-center justify-center mx-auto mb-4">
+                    <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <circle cx="11" cy="11" r="8"/><path stroke-linecap="round" d="M21 21l-4.35-4.35"/>
+                    </svg>
+                </div>
+                <h3 class="text-lg font-bold text-navy-900">No matching products found</h3>
+                <p class="text-sm text-slate-500 mt-1 max-w-md mx-auto">Try clearing your search term or switching back to "All Products" to browse our full campus store.</p>
+                <button type="button" onclick="resetStoreFilters()" class="mt-5 px-5 py-2.5 rounded-xl bg-retail-500 hover:bg-retail-600 text-white text-sm font-bold transition-colors cursor-pointer">
+                    Show All Products
+                </button>
+            </div>
+        </section>
+
+        <!-- =====================================================================
+             8. DEDICATED "TRINITY REPAIR & TECH LAB" BANNER SECTION
+        ====================================================================== -->
+        <section id="repair-lab" class="bg-navy-900 text-white rounded-3xl p-6 sm:p-10 shadow-store overflow-hidden relative">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                <div class="lg:col-span-7 space-y-4">
+                    <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-retail-500/20 text-retail-500 text-xs font-extrabold uppercase tracking-wider">
+                        Trinity Repair &amp; Tech Lab
+                    </span>
+                    <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight">
+                        Need a Screen Swap, Battery Fix, or Speed Upgrade?
+                    </h2>
+                    <p class="text-sm sm:text-base text-slate-300 leading-relaxed max-w-2xl">
+                        Our on-site diagnostic bench handles student &amp; office laptops, PlayStation/Xbox servicing, and clean OS setups with transparent pricing before any repair begins.
+                    </p>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
+                        <div class="p-3.5 rounded-xl bg-navy-800/90 border border-slate-700/80 flex items-center gap-3">
+                            <span class="w-8 h-8 rounded-lg bg-retail-500/20 text-retail-500 flex items-center justify-center font-bold text-xs shrink-0">01</span>
+                            <div>
+                                <p class="text-sm font-bold text-white">Screen &amp; Battery Replacement</p>
+                                <p class="text-xs text-slate-400">HP, Dell, Lenovo, MacBook</p>
+                            </div>
+                        </div>
+                        <div class="p-3.5 rounded-xl bg-navy-800/90 border border-slate-700/80 flex items-center gap-3">
+                            <span class="w-8 h-8 rounded-lg bg-retail-500/20 text-retail-500 flex items-center justify-center font-bold text-xs shrink-0">02</span>
+                            <div>
+                                <p class="text-sm font-bold text-white">Windows / macOS &amp; Office</p>
+                                <p class="text-xs text-slate-400">Clean install &amp; data backup</p>
+                            </div>
+                        </div>
+                        <div class="p-3.5 rounded-xl bg-navy-800/90 border border-slate-700/80 flex items-center gap-3">
+                            <span class="w-8 h-8 rounded-lg bg-retail-500/20 text-retail-500 flex items-center justify-center font-bold text-xs shrink-0">03</span>
+                            <div>
+                                <p class="text-sm font-bold text-white">Virus Removal &amp; SSD Tune-Up</p>
+                                <p class="text-xs text-slate-400">Same-day turnaround</p>
+                            </div>
+                        </div>
+                        <div class="p-3.5 rounded-xl bg-navy-800/90 border border-slate-700/80 flex items-center gap-3">
+                            <span class="w-8 h-8 rounded-lg bg-retail-500/20 text-retail-500 flex items-center justify-center font-bold text-xs shrink-0">04</span>
+                            <div>
+                                <p class="text-sm font-bold text-white">PS4 / PS5 / Xbox Servicing</p>
+                                <p class="text-xs text-slate-400">HDMI ports, cleaning &amp; pads</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-5 bg-white text-navy-900 rounded-2xl p-6 shadow-xl">
+                    <h3 class="text-lg font-extrabold text-navy-900">Express Repair Ticket</h3>
+                    <p class="text-xs text-slate-500 mt-1">Reserve a bench slot or get an instant WhatsApp estimate.</p>
+
+                    <div class="mt-4 space-y-3 text-xs text-slate-700">
+                        <div class="flex items-center justify-between py-2 border-b border-slate-100">
+                            <span class="font-semibold">Initial Diagnostic Check</span>
+                            <span class="font-bold text-whatsapp-600">Free with Repair</span>
+                        </div>
+                        <div class="flex items-center justify-between py-2 border-b border-slate-100">
+                            <span class="font-semibold">OS &amp; Software Tune-Up</span>
+                            <span class="font-bold text-navy-900">Same-Day</span>
+                        </div>
+                        <div class="flex items-center justify-between py-2">
+                            <span class="font-semibold">Location</span>
+                            <span class="font-bold text-navy-900">Near Campus, Gomoa East</span>
+                        </div>
+                    </div>
+
+                    <button type="button" onclick="openRepairModal()"
+                            class="mt-5 w-full py-3.5 px-5 rounded-xl bg-retail-500 hover:bg-retail-600 text-white font-bold text-sm shadow-sm transition-colors cursor-pointer">
+                        Book Repair Slot Now
+                    </button>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- =====================================================================
+         9. AUTHENTIC RETAIL STORE FOOTER
+    ====================================================================== -->
+    <footer class="bg-navy-950 text-slate-300 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10">
+                <!-- Col 1: Brand Info -->
+                <div class="space-y-4">
+                    <div class="flex items-center gap-2.5">
+                        <div class="w-9 h-9 rounded-xl bg-retail-500 text-white flex items-center justify-center">
+                            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="3" y="4" width="18" height="12" rx="2"/>
+                                <path d="M2 20h20"/>
+                                <path d="M9 10h6"/>
+                                <path d="M12 10v3"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <span class="block text-base font-extrabold text-white leading-none">TRINITY</span>
+                            <span class="block text-[11px] font-bold uppercase tracking-wider text-retail-500">Computer Lab</span>
+                        </div>
+                    </div>
+                    <p class="text-xs text-slate-400 leading-relaxed">
+                        Your trusted campus &amp; local tech retailer in Ghana for tested laptops, gaming consoles, accessories, and fast hardware repairs.
+                    </p>
+                    <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-navy-900 border border-slate-800 text-xs text-whatsapp-500 font-semibold">
+                        <span class="w-2 h-2 rounded-full bg-whatsapp-500"></span>
+                        Pay on Delivery &amp; MoMo Accepted
+                    </div>
+                </div>
+
+                <!-- Col 2: Shop Categories -->
+                <div>
+                    <h3 class="text-xs font-extrabold uppercase tracking-wider text-white mb-4">Shop Categories</h3>
+                    <ul class="space-y-2.5 text-xs text-slate-400">
+                        <li><button type="button" onclick="selectDepartment('laptops')" class="hover:text-retail-500 transition-colors cursor-pointer">Business &amp; Student Laptops</button></li>
+                        <li><button type="button" onclick="selectDepartment('consoles')" class="hover:text-retail-500 transition-colors cursor-pointer">PS5, PS4 &amp; Xbox Consoles</button></li>
+                        <li><button type="button" onclick="selectDepartment('controllers')" class="hover:text-retail-500 transition-colors cursor-pointer">DualSense &amp; DualShock Pads</button></li>
+                        <li><button type="button" onclick="selectDepartment('accessories')" class="hover:text-retail-500 transition-colors cursor-pointer">NVMe SSDs &amp; Laptop Chargers</button></li>
+                    </ul>
+                </div>
+
+                <!-- Col 3: Customer Service -->
+                <div>
+                    <h3 class="text-xs font-extrabold uppercase tracking-wider text-white mb-4">Customer Service</h3>
+                    <ul class="space-y-2.5 text-xs text-slate-400">
+                        <li><button type="button" onclick="showInfoPolicy('Warranty Policy', 'All laptops and gaming consoles include a verified Trinity Lab hardware test guarantee and 30-day functional warranty against factory defects.')" class="hover:text-retail-500 transition-colors cursor-pointer">Warranty Policy</button></li>
+                        <li><button type="button" onclick="showInfoPolicy('Delivery Information', 'Free same-day campus pickup & hostel drop-off in Gomoa East. Local delivery is GH₵ 30, and tracked nationwide courier across Ghana is GH₵ 60.')" class="hover:text-retail-500 transition-colors cursor-pointer">Delivery Information</button></li>
+                        <li><button type="button" onclick="showInfoPolicy('Repair Terms', 'We diagnose your device first and give you a clear GH₵ quote before starting any work. No fix, no labor charge.')" class="hover:text-retail-500 transition-colors cursor-pointer">Repair Desk Terms</button></li>
+                        <li><button type="button" onclick="openRepairModal()" class="hover:text-retail-500 transition-colors cursor-pointer">Book a Repair Slot</button></li>
+                    </ul>
+                </div>
+
+                <!-- Col 4: Store Hours & Location -->
+                <div>
+                    <h3 class="text-xs font-extrabold uppercase tracking-wider text-white mb-4">Store Hours &amp; Contact</h3>
+                    <ul class="space-y-2.5 text-xs text-slate-400">
+                        <li><strong class="text-slate-200">Location:</strong> Campus Main Road, Gomoa East, Ghana</li>
+                        <li><strong class="text-slate-200">Mon – Sat:</strong> 8:00 AM – 7:00 PM</li>
+                        <li><strong class="text-slate-200">Sunday:</strong> Closed (WhatsApp open)</li>
+                        <li class="pt-1">
+                            <button type="button" onclick="openDirectWhatsApp('Hello Trinity Computer Lab!')" class="text-whatsapp-500 hover:underline font-bold cursor-pointer">
+                                WhatsApp: +233 59 633 3890
+                            </button>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="mt-10 pt-6 border-t border-slate-800/80 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+                <p>&copy; <span id="footer-year"></span> Trinity Computer Lab Ghana. All rights reserved.</p>
+                <p>Prices in Ghana Cedis (GH₵) • Campus Pickup &amp; Nationwide Delivery</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- =====================================================================
+         6. INTERACTIVE PRODUCT QUICK-VIEW MODAL
+    ====================================================================== -->
+    <div id="quick-view-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-navy-950/70 backdrop-blur-sm p-4" role="dialog" aria-modal="true">
+        <div class="bg-white rounded-3xl max-w-2xl w-full overflow-hidden shadow-2xl border border-slate-200">
+            <div class="flex items-center justify-between px-6 py-4 border-b border-slate-100">
+                <span id="qv-badge" class="text-xs font-extrabold uppercase tracking-wider px-2.5 py-1 rounded-lg bg-retail-50 text-retail-600">Featured</span>
+                <button type="button" onclick="closeQuickView()" class="w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-600 flex items-center justify-center font-bold cursor-pointer" aria-label="Close modal">&times;</button>
+            </div>
+
+            <div class="p-6 sm:p-8 grid grid-cols-1 md:grid-cols-12 gap-6 items-center">
+                <!-- Left Artwork -->
+                <div class="md:col-span-5 bg-canvas rounded-2xl p-6 flex items-center justify-center border border-slate-200/70" id="qv-svg-container">
+                </div>
+
+                <!-- Right Details -->
+                <div class="md:col-span-7 space-y-4">
+                    <div>
+                        <p id="qv-category" class="text-xs font-bold uppercase tracking-wider text-slate-400">Laptops</p>
+                        <h3 id="qv-title" class="text-xl font-extrabold text-navy-900 mt-0.5">Product Title</h3>
+                        <div class="flex items-center gap-2 mt-1.5 text-xs">
+                            <span id="qv-rating" class="font-bold text-amber-500">★★★★★ 4.9</span>
+                            <span id="qv-reviews" class="text-slate-400">(24 verified reviews)</span>
+                            <span id="qv-stock-pill" class="ml-auto px-2 py-0.5 rounded-md bg-whatsapp-50 text-whatsapp-600 font-bold">In Stock</span>
+                        </div>
+                    </div>
+
+                    <div class="flex items-baseline gap-3">
+                        <span id="qv-price" class="text-2xl font-extrabold text-navy-900">GH₵ 0</span>
+                        <span id="qv-old-price" class="text-sm text-slate-400 line-through"></span>
+                        <span id="qv-discount" class="text-xs font-extrabold text-retail-600 bg-retail-50 px-2 py-0.5 rounded-md"></span>
+                    </div>
+
+                    <ul id="qv-specs-list" class="space-y-1.5 text-xs text-slate-600 bg-canvas p-3.5 rounded-xl border border-slate-100">
+                    </ul>
+
+                    <div class="flex items-center gap-2 text-xs text-slate-600">
+                        <svg class="w-4 h-4 text-whatsapp-500 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                        </svg>
+                        <span id="qv-warranty">Trinity Lab Tested + 30-Day Functional Warranty</span>
+                    </div>
+
+                    <!-- Quantity + Action Buttons -->
+                    <div class="pt-2 space-y-2.5">
+                        <div class="flex items-center gap-3">
+                            <div class="flex items-center border border-slate-200 rounded-xl overflow-hidden bg-canvas">
+                                <button type="button" onclick="adjustQvQty(-1)" class="px-3.5 py-2.5 font-bold text-navy-900 hover:bg-slate-200 cursor-pointer">-</button>
+                                <span id="qv-qty" class="px-3.5 py-2.5 text-sm font-extrabold text-navy-900">1</span>
+                                <button type="button" onclick="adjustQvQty(1)" class="px-3.5 py-2.5 font-bold text-navy-900 hover:bg-slate-200 cursor-pointer">+</button>
+                            </div>
+                            <button type="button" id="qv-add-cart-btn"
+                                    class="flex-1 py-3 px-4 rounded-xl bg-retail-500 hover:bg-retail-600 text-white text-sm font-bold shadow-sm transition-colors cursor-pointer">
+                                Add to Cart
+                            </button>
+                        </div>
+                        <button type="button" id="qv-whatsapp-btn"
+                                class="w-full py-2.5 px-4 rounded-xl bg-whatsapp-50 hover:bg-whatsapp-500 text-whatsapp-600 hover:text-white border border-whatsapp-500/30 text-xs font-bold transition-colors cursor-pointer">
+                            Order Directly on WhatsApp
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- =====================================================================
+         7. SLIDE-OVER SHOPPING CART DRAWER & CHECKOUT FLOW
+    ====================================================================== -->
+    <div id="cart-drawer-backdrop" class="fixed inset-0 z-50 hidden bg-navy-950/60 backdrop-blur-xs transition-opacity" onclick="closeCartDrawer()"></div>
+    <aside id="cart-drawer" class="fixed top-0 right-0 z-50 h-full w-full max-w-md bg-white shadow-2xl transform translate-x-full transition-transform duration-300 flex flex-col" aria-label="Shopping Cart">
+        <!-- Drawer Header -->
+        <div class="px-6 py-4 bg-navy-900 text-white flex items-center justify-between">
+            <div class="flex items-center gap-2.5">
+                <svg class="w-5 h-5 text-retail-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z"/>
+                </svg>
+                <h2 class="text-base font-extrabold">Your Cart (<span id="drawer-cart-count">0</span>)</h2>
+            </div>
+            <button type="button" onclick="closeCartDrawer()" class="w-8 h-8 rounded-lg bg-white/10 hover:bg-white/20 flex items-center justify-center text-white font-bold cursor-pointer" aria-label="Close cart">&times;</button>
+        </div>
+
+        <!-- Drawer Scrollable Content -->
+        <div class="flex-1 overflow-y-auto p-5 space-y-5">
+            <!-- Empty Cart View -->
+            <div id="empty-cart-view" class="py-12 text-center space-y-3">
+                <div class="w-14 h-14 rounded-2xl bg-canvas text-slate-400 flex items-center justify-center mx-auto">
+                    <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/>
+                    </svg>
+                </div>
+                <p class="text-base font-bold text-navy-900">Your cart is empty</p>
+                <p class="text-xs text-slate-500 max-w-xs mx-auto">Browse tested laptops, PS5/PS4 consoles, controllers, and accessories to add items.</p>
+                <button type="button" onclick="closeCartDrawer()" class="mt-2 px-5 py-2.5 rounded-xl bg-retail-500 text-white text-xs font-bold cursor-pointer">
+                    Start Shopping
+                </button>
+            </div>
+
+            <!-- Cart Items List -->
+            <div id="cart-items-list" class="space-y-3 hidden"></div>
+
+            <!-- Checkout Form (Shown when cart has items) -->
+            <div id="cart-checkout-section" class="hidden space-y-4 pt-4 border-t border-slate-200">
+                <div>
+                    <label class="block text-xs font-extrabold uppercase tracking-wider text-navy-900 mb-2">Delivery Option</label>
+                    <div class="space-y-2 text-xs">
+                        <label class="flex items-center justify-between p-3 rounded-xl border border-slate-200 bg-canvas cursor-pointer">
+                            <span class="flex items-center gap-2 font-semibold text-navy-900">
+                                <input type="radio" name="delivery-option" value="0" data-label="Campus Pickup (Gomoa East)" checked onchange="renderCart()" class="text-retail-600 focus:ring-retail-500">
+                                Campus Pickup (Gomoa East)
+                            </span>
+                            <span class="font-extrabold text-whatsapp-600">FREE</span>
+                        </label>
+                        <label class="flex items-center justify-between p-3 rounded-xl border border-slate-200 bg-canvas cursor-pointer">
+                            <span class="flex items-center gap-2 font-semibold text-navy-900">
+                                <input type="radio" name="delivery-option" value="30" data-label="Local Delivery (Hostel / Town)" onchange="renderCart()" class="text-retail-600 focus:ring-retail-500">
+                                Local Delivery (Hostel / Town)
+                            </span>
+                            <span class="font-extrabold text-navy-900">GH₵ 30</span>
+                        </label>
+                        <label class="flex items-center justify-between p-3 rounded-xl border border-slate-200 bg-canvas cursor-pointer">
+                            <span class="flex items-center gap-2 font-semibold text-navy-900">
+                                <input type="radio" name="delivery-option" value="60" data-label="Nationwide Courier (Ghana)" onchange="renderCart()" class="text-retail-600 focus:ring-retail-500">
+                                Nationwide Courier (Ghana)
+                            </span>
+                            <span class="font-extrabold text-navy-900">GH₵ 60</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="space-y-2.5">
+                    <label class="block text-xs font-extrabold uppercase tracking-wider text-navy-900">Customer Details</label>
+                    <input type="text" id="checkout-name" placeholder="Full Name (e.g., Ama Boateng)" class="w-full px-3.5 py-2.5 rounded-xl bg-canvas border border-slate-200 text-xs text-navy-900 focus:outline-none focus:border-retail-500">
+                    <input type="tel" id="checkout-phone" placeholder="Phone / WhatsApp Number (e.g., 024 000 0000)" class="w-full px-3.5 py-2.5 rounded-xl bg-canvas border border-slate-200 text-xs text-navy-900 focus:outline-none focus:border-retail-500">
+                    <input type="text" id="checkout-location" placeholder="Hostel / Hall / Delivery Landmark" class="w-full px-3.5 py-2.5 rounded-xl bg-canvas border border-slate-200 text-xs text-navy-900 focus:outline-none focus:border-retail-500">
+                </div>
+            </div>
+        </div>
+
+        <!-- Drawer Sticky Footer Totals & Order Actions -->
+        <div id="cart-footer" class="hidden p-5 bg-canvas border-t border-slate-200 space-y-3">
+            <div class="space-y-1 text-xs">
+                <div class="flex justify-between text-slate-600">
+                    <span>Subtotal</span>
+                    <span id="cart-subtotal" class="font-bold text-navy-900">GH₵ 0</span>
+                </div>
+                <div class="flex justify-between text-slate-600">
+                    <span>Delivery Fee</span>
+                    <span id="cart-delivery-fee" class="font-bold text-navy-900">GH₵ 0</span>
+                </div>
+                <div class="flex justify-between text-base font-extrabold text-navy-900 pt-1.5 border-t border-slate-200">
+                    <span>Total Payable</span>
+                    <span id="cart-grand-total" class="text-retail-600">GH₵ 0</span>
+                </div>
+            </div>
+
+            <div class="space-y-2">
+                <button type="button" onclick="checkoutViaWhatsApp()"
+                        class="w-full py-3 px-4 rounded-xl bg-whatsapp-500 hover:bg-whatsapp-600 text-white text-xs sm:text-sm font-extrabold flex items-center justify-center gap-2 shadow-sm transition-colors cursor-pointer">
+                    <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
+                        <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+                    </svg>
+                    Complete Order via WhatsApp
+                </button>
+                <button type="button" onclick="placePayOnDeliveryOrder()"
+                        class="w-full py-2.5 px-4 rounded-xl bg-navy-900 hover:bg-retail-600 text-white text-xs font-bold transition-colors cursor-pointer">
+                    Place Pay-on-Delivery Order
+                </button>
+            </div>
+        </div>
+    </aside>
+
+    <!-- =====================================================================
+         BOOK REPAIR SLOT MODAL
+    ====================================================================== -->
+    <div id="repair-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-navy-950/70 backdrop-blur-sm p-4" role="dialog" aria-modal="true">
+        <div class="bg-white rounded-3xl max-w-lg w-full p-6 sm:p-8 shadow-2xl border border-slate-200">
+            <div class="flex items-center justify-between pb-4 border-b border-slate-100">
+                <div>
+                    <span class="text-[11px] font-extrabold uppercase tracking-wider text-retail-600">Trinity Express Repair Desk</span>
+                    <h3 class="text-lg font-extrabold text-navy-900">Book a Repair or Upgrade Slot</h3>
+                </div>
+                <button type="button" onclick="closeRepairModal()" class="w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-600 flex items-center justify-center font-bold cursor-pointer">&times;</button>
+            </div>
+
+            <form id="repair-ticket-form" class="mt-5 space-y-4">
+                <div>
+                    <label class="block text-xs font-bold text-navy-900 mb-1.5">Service Needed</label>
+                    <select id="repair-service-type" class="w-full px-3.5 py-2.5 rounded-xl bg-canvas border border-slate-200 text-sm font-medium text-navy-900 focus:outline-none focus:border-retail-500">
+                        <option value="Screen / Battery Replacement">Screen / Battery Replacement</option>
+                        <option value="Windows / macOS & MS Office Setup">Windows / macOS &amp; MS Office Setup</option>
+                        <option value="SSD / RAM Speed Upgrade">SSD / RAM Speed Upgrade</option>
+                        <option value="Virus Removal & System Tune-Up">Virus Removal &amp; System Tune-Up</option>
+                        <option value="PS4 / PS5 / Xbox Console or Pad Repair">PS4 / PS5 / Xbox Console or Pad Repair</option>
+                    </select>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                    <div>
+                        <label class="block text-xs font-bold text-navy-900 mb-1.5">Your Name</label>
+                        <input type="text" id="repair-customer-name" required placeholder="e.g., Kwame Mensah" class="w-full px-3.5 py-2.5 rounded-xl bg-canvas border border-slate-200 text-sm text-navy-900 focus:outline-none focus:border-retail-500">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-navy-900 mb-1.5">Device Model</label>
+                        <input type="text" id="repair-device-model" required placeholder="e.g., HP EliteBook 840 G5" class="w-full px-3.5 py-2.5 rounded-xl bg-canvas border border-slate-200 text-sm text-navy-900 focus:outline-none focus:border-retail-500">
+                    </div>
+                </div>
+
+                <div>
+                    <label class="block text-xs font-bold text-navy-900 mb-1.5">Describe the Issue</label>
+                    <textarea id="repair-issue-notes" rows="2" placeholder="e.g., Battery drains quickly or need 512GB NVMe upgrade..." class="w-full px-3.5 py-2.5 rounded-xl bg-canvas border border-slate-200 text-sm text-navy-900 focus:outline-none focus:border-retail-500"></textarea>
+                </div>
+
+                <button type="submit" class="w-full py-3.5 px-5 rounded-xl bg-whatsapp-500 hover:bg-whatsapp-600 text-white font-extrabold text-sm shadow-sm transition-colors cursor-pointer">
+                    Generate Repair Ticket on WhatsApp
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- =====================================================================
+         UNIVERSAL ORDER / WHATSAPP RECEIPT CONFIRMATION MODAL
+    ====================================================================== -->
+    <div id="receipt-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-navy-950/75 backdrop-blur-sm p-4" role="dialog" aria-modal="true">
+        <div class="bg-white rounded-3xl max-w-md w-full p-6 sm:p-8 shadow-2xl border border-slate-200">
+            <div class="flex items-center justify-between mb-4">
+                <div class="w-11 h-11 rounded-2xl bg-whatsapp-50 text-whatsapp-600 flex items-center justify-center">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/>
+                    </svg>
+                </div>
+                <button type="button" onclick="closeReceiptModal()" class="w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-600 flex items-center justify-center font-bold cursor-pointer">&times;</button>
+            </div>
+
+            <h3 id="receipt-modal-title" class="text-xl font-extrabold text-navy-900">Order Summary Ready</h3>
+            <p id="receipt-modal-subtitle" class="text-xs text-slate-600 mt-1 leading-relaxed">
+                Send this itemized receipt directly to Trinity Computer Lab on WhatsApp for instant confirmation.
+            </p>
+
+            <pre id="receipt-modal-body" class="my-4 p-4 rounded-2xl bg-canvas border border-slate-200 text-xs text-navy-900 font-mono whitespace-pre-wrap leading-relaxed max-h-60 overflow-y-auto"></pre>
+
+            <div class="flex flex-col sm:flex-row gap-2.5">
+                <a id="receipt-whatsapp-link" href="#" target="_blank" rel="noopener noreferrer"
+                   class="flex-1 py-3 px-4 rounded-xl bg-whatsapp-500 hover:bg-whatsapp-600 text-white text-xs font-extrabold text-center shadow-sm transition-colors">
+                    Open WhatsApp Now
+                </a>
+                <button type="button" id="receipt-copy-btn" onclick="copyReceiptText()"
+                        class="py-3 px-4 rounded-xl bg-canvas hover:bg-slate-200 text-navy-900 border border-slate-200 text-xs font-bold transition-colors cursor-pointer">
+                    Copy Receipt
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- =====================================================================
+         TOAST NOTIFICATION
+    ====================================================================== -->
+    <div id="store-toast" class="fixed bottom-5 right-5 z-50 hidden items-center gap-2.5 bg-navy-900 text-white px-4 py-3 rounded-2xl shadow-xl border border-slate-700 text-xs font-bold">
+        <span class="w-2.5 h-2.5 rounded-full bg-whatsapp-500"></span>
+        <span id="store-toast-text">Added to cart</span>
+    </div>
+
+    <!-- =====================================================================
+         JAVASCRIPT: COMPLETE STOREFRONT LOGIC
+    ====================================================================== -->
+    <script>
+        /**
+         * Store Configuration
+         */
+        const WHATSAPP_PHONE = "233596333890";
+
+        /**
+         * Reusable Clean SVG Product Illustrations
+         */
+        const SVGS = {
+            hpLaptop: `<svg class="w-28 h-28" viewBox="0 0 110 110" fill="none"><rect x="18" y="24" width="74" height="48" rx="6" fill="#0F172A"/><rect x="23" y="29" width="64" height="38" rx="3" fill="#1E293B"/><rect x="30" y="36" width="28" height="4" rx="2" fill="#3B82F6"/><rect x="30" y="44" width="46" height="3" rx="1.5" fill="#64748B"/><rect x="30" y="51" width="36" height="3" rx="1.5" fill="#64748B"/><path d="M10 72H100L95 78C94 79.2 92.6 80 91 80H19C17.4 80 16 79.2 15 78L10 72Z" fill="#CBD5E1"/></svg>`,
+            dellLaptop: `<svg class="w-28 h-28" viewBox="0 0 110 110" fill="none"><rect x="18" y="24" width="74" height="48" rx="6" fill="#1E293B"/><rect x="23" y="29" width="64" height="38" rx="3" fill="#0F172A"/><circle cx="55" cy="48" r="10" stroke="#3B82F6" stroke-width="2.5"/><path d="M10 72H100L95 78C94 79.2 92.6 80 91 80H19C17.4 80 16 79.2 15 78L10 72Z" fill="#94A3B8"/></svg>`,
+            macbook: `<svg class="w-28 h-28" viewBox="0 0 110 110" fill="none"><rect x="17" y="23" width="76" height="49" rx="7" fill="#334155"/><rect x="21" y="27" width="68" height="41" rx="3" fill="#0F172A"/><rect x="32" y="37" width="46" height="20" rx="4" fill="#F97316" fill-opacity="0.22"/><rect x="40" y="45" width="30" height="4" rx="2" fill="#F97316"/><path d="M9 72H101L97 78C96 79.2 94.6 80 93 80H17C15.4 80 14 79.2 13 78L9 72Z" fill="#E2E8F0"/></svg>`,
+            thinkpad: `<svg class="w-28 h-28" viewBox="0 0 110 110" fill="none"><rect x="18" y="24" width="74" height="48" rx="5" fill="#090E1A"/><rect x="23" y="29" width="64" height="38" rx="2" fill="#1E293B"/><circle cx="55" cy="48" r="4" fill="#EF4444"/><path d="M10 72H100L96 79H14L10 72Z" fill="#1E293B"/><rect x="49" y="74" width="12" height="2.5" rx="1" fill="#EF4444"/></svg>`,
+            ps5: `<svg class="w-28 h-28" viewBox="0 0 110 110" fill="none"><path d="M38 18L72 23V87L38 92V18Z" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/><path d="M44 22L66 25V85L44 88V22Z" fill="#0F172A"/><line x1="55" y1="28" x2="55" y2="82" stroke="#3B82F6" stroke-width="2.5" stroke-linecap="round"/></svg>`,
+            ps4: `<svg class="w-28 h-28" viewBox="0 0 110 110" fill="none"><path d="M24 36L86 30V52L24 58V36Z" fill="#0F172A"/><path d="M24 58L86 52V74L24 80V58Z" fill="#1E293B"/><line x1="24" y1="58" x2="86" y2="52" stroke="#3B82F6" stroke-width="2.5"/></svg>`,
+            xbox: `<svg class="w-28 h-28" viewBox="0 0 110 110" fill="none"><rect x="30" y="22" width="50" height="66" rx="8" fill="#0F172A"/><circle cx="55" cy="46" r="14" fill="#1E293B" stroke="#10B981" stroke-width="2.5"/><path d="M48 39L62 53M62 39L48 53" stroke="#10B981" stroke-width="2.5" stroke-linecap="round"/></svg>`,
+            controller: `<svg class="w-28 h-28" viewBox="0 0 110 110" fill="none"><path d="M26 46C26 38 33 32 41 32H69C77 32 84 38 84 46L89 70C90 76 85 81 79 81C75 81 72 79 70 75L65 65H45L40 75C38 79 35 81 31 81C25 81 20 76 21 70L26 46Z" fill="#0F172A"/><path d="M36 47H46M41 42V52" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/><circle cx="69" cy="44" r="2.5" fill="#10B981"/><circle cx="75" cy="50" r="2.5" fill="#EF4444"/><circle cx="63" cy="50" r="2.5" fill="#EC4899"/><circle cx="69" cy="56" r="2.5" fill="#3B82F6"/><circle cx="46" cy="57" r="4.5" fill="#475569"/><circle cx="64" cy="57" r="4.5" fill="#475569"/></svg>`,
+            ssd: `<svg class="w-28 h-28" viewBox="0 0 110 110" fill="none"><rect x="22" y="38" width="66" height="34" rx="5" fill="#0F172A"/><rect x="30" y="45" width="22" height="20" rx="3" fill="#2563EB"/><rect x="58" y="45" width="20" height="8" rx="2" fill="#F97316"/><rect x="58" y="57" width="20" height="8" rx="2" fill="#475569"/><rect x="16" y="47" width="6" height="16" rx="1" fill="#FBBF24"/></svg>`,
+            charger: `<svg class="w-28 h-28" viewBox="0 0 110 110" fill="none"><rect x="35" y="30" width="40" height="32" rx="6" fill="#0F172A"/><rect x="46" y="18" width="5" height="12" rx="1.5" fill="#94A3B8"/><rect x="60" y="18" width="5" height="12" rx="1.5" fill="#94A3B8"/><circle cx="55" cy="46" r="4.5" fill="#10B981"/><path d="M55 62V78C55 83 59 86 64 86H78" stroke="#F97316" stroke-width="3.5" stroke-linecap="round"/><rect x="76" y="81" width="12" height="9" rx="2" fill="#0F172A"/></svg>`,
+            mouse: `<svg class="w-28 h-28" viewBox="0 0 110 110" fill="none"><rect x="37" y="22" width="36" height="66" rx="18" fill="#0F172A"/><rect x="52" y="32" width="6" height="14" rx="3" fill="#F97316"/><path d="M37 52H73" stroke="#334155" stroke-width="2"/></svg>`,
+            backpack: `<svg class="w-28 h-28" viewBox="0 0 110 110" fill="none"><path d="M44 26C44 20 49 16 55 16C61 16 66 20 66 26V32H44V26Z" stroke="#0F172A" stroke-width="4"/><rect x="28" y="30" width="54" height="62" rx="14" fill="#1E293B"/><rect x="36" y="54" width="38" height="28" rx="8" fill="#0F172A"/><rect x="45" y="42" width="20" height="4" rx="2" fill="#F97316"/></svg>`
+        };
+
+        /**
+         * Complete Product Catalog (Ghana Cedis Pricing)
+         */
+        const PRODUCTS = [
+            {
+                id: 'hp-elitebook-840-g6',
+                title: 'HP EliteBook 840 G6 Core i5',
+                subtitle: '16GB RAM • 512GB NVMe SSD • 14" FHD',
+                category: 'laptops',
+                categoryLabel: 'Laptops & MacBooks',
+                price: 4650,
+                oldPrice: 5200,
+                discount: '-11%',
+                flashDeal: true,
+                unitsLeft: 4,
+                inStock: true,
+                rating: 4.9,
+                reviews: 38,
+                warranty: '30-Day Functional Warranty + Original Charger',
+                specs: [
+                    'Intel Core i5 (8th Gen) Quad-Core Processor',
+                    '16GB DDR4 RAM + Ultra-Fast 512GB NVMe SSD',
+                    '14-inch Anti-Glare Full HD IPS Display',
+                    'Backlit Keyboard, Fingerprint Reader & Windows 11 Pro'
+                ],
+                svg: SVGS.hpLaptop
+            },
+            {
+                id: 'ps5-slim-console',
+                title: 'Sony PlayStation 5 (PS5) Disc Edition',
+                subtitle: '1TB Ultra-High Speed SSD • 4K 120Hz',
+                category: 'consoles',
+                categoryLabel: 'Gaming Consoles',
+                price: 7850,
+                oldPrice: 8600,
+                discount: '-9%',
+                flashDeal: true,
+                unitsLeft: 3,
+                inStock: true,
+                rating: 5.0,
+                reviews: 29,
+                warranty: 'Tested In-Store + 1 DualSense Wireless Controller',
+                specs: [
+                    '1TB Custom NVMe SSD with Lightning-Fast Load Times',
+                    'Includes 1x Original Sony DualSense Wireless Controller',
+                    '4K HDR Gaming Output + HDMI 2.1 & Power Cables',
+                    'Thoroughly inspected & ready for campus or home setup'
+                ],
+                svg: SVGS.ps5
+            },
+            {
+                id: 'dualsense-ps5-pad',
+                title: 'PS5 DualSense Wireless Controller',
+                subtitle: 'Haptic Feedback • Adaptive Triggers • USB-C',
+                category: 'controllers',
+                categoryLabel: 'Controllers & Audio',
+                price: 920,
+                oldPrice: 1080,
+                discount: '-15%',
+                flashDeal: true,
+                unitsLeft: 7,
+                inStock: true,
+                rating: 4.8,
+                reviews: 44,
+                warranty: 'Zero Stick-Drift Tested + 14-Day Exchange Guarantee',
+                specs: [
+                    'Authentic Haptic Feedback & Adaptive Triggers',
+                    'Built-in Microphone Array & 3.5mm Headset Jack',
+                    'Strong Internal Rechargeable Battery (USB-C)',
+                    'Compatible with PS5, Windows PC & Mobile'
+                ],
+                svg: SVGS.controller
+            },
+            {
+                id: 'nvme-ssd-512gb',
+                title: '512GB M.2 NVMe PCIe Gen3 SSD',
+                subtitle: 'Up to 3,200MB/s Read • Free OS Cloning Available',
+                category: 'accessories',
+                categoryLabel: 'Accessories & Storage',
+                price: 580,
+                oldPrice: 680,
+                discount: '-15%',
+                flashDeal: true,
+                unitsLeft: 9,
+                inStock: true,
+                rating: 4.9,
+                reviews: 51,
+                warranty: '1-Year Replacement Warranty + Free Lab Installation',
+                specs: [
+                    'Boots Windows 10/11 in under 10 seconds',
+                    'Compatible with HP, Dell, Lenovo & Asus M.2 laptops',
+                    'Includes free installation at Trinity Lab Gomoa East',
+                    'Low power draw for improved laptop battery life'
+                ],
+                svg: SVGS.ssd
+            },
+            {
+                id: 'dell-latitude-7400',
+                title: 'Dell Latitude 7400 Business Laptop',
+                subtitle: '16GB RAM • 256GB SSD • Carbon/Aluminum',
+                category: 'laptops',
+                categoryLabel: 'Laptops & MacBooks',
+                price: 4200,
+                oldPrice: 4600,
+                discount: '-9%',
+                flashDeal: false,
+                unitsLeft: 6,
+                inStock: true,
+                rating: 4.8,
+                reviews: 22,
+                warranty: '30-Day Functional Warranty + Original Dell Adapter',
+                specs: [
+                    'Intel Core i5-8365U Business-Class Processor',
+                    '16GB RAM + 256GB PCIe NVMe SSD',
+                    'Long-lasting battery (5+ hours real student usage)',
+                    'Windows 11 Pro & MS Office Suite Pre-installed'
+                ],
+                svg: SVGS.dellLaptop
+            },
+            {
+                id: 'macbook-pro-13-m1',
+                title: 'Apple MacBook Pro 13" (M1 Chip)',
+                subtitle: '8GB Unified Memory • 256GB SSD • Touch Bar',
+                category: 'laptops',
+                categoryLabel: 'Laptops & MacBooks',
+                price: 8900,
+                oldPrice: 9700,
+                discount: '-8%',
+                flashDeal: false,
+                unitsLeft: 2,
+                inStock: true,
+                rating: 5.0,
+                reviews: 19,
+                warranty: '30-Day Trinity Lab Warranty + 61W USB-C Charger',
+                specs: [
+                    'Apple M1 8-Core CPU & 8-Core GPU',
+                    '13.3-inch Retina Display with True Tone',
+                    'Up to 15 hours battery life for all-day lectures',
+                    'Clean macOS Sonoma installation ready out of box'
+                ],
+                svg: SVGS.macbook
+            },
+            {
+                id: 'lenovo-thinkpad-t480',
+                title: 'Lenovo ThinkPad T480 Core i5',
+                subtitle: '8GB RAM • 256GB SSD • Dual Battery System',
+                category: 'laptops',
+                categoryLabel: 'Laptops & MacBooks',
+                price: 3650,
+                oldPrice: 4000,
+                discount: '-9%',
+                flashDeal: false,
+                unitsLeft: 5,
+                inStock: true,
+                rating: 4.9,
+                reviews: 33,
+                warranty: '30-Day Functional Warranty + USB-C Charger',
+                specs: [
+                    'Legendary spill-resistant ThinkPad keyboard',
+                    'Intel Core i5 Quad-Core • 8GB RAM • 256GB SSD',
+                    'USB-C Thunderbolt 3, HDMI & Ethernet Ports',
+                    'Ideal for coding, engineering & dissertation writing'
+                ],
+                svg: SVGS.thinkpad
+            },
+            {
+                id: 'ps4-pro-1tb',
+                title: 'PlayStation 4 Pro (PS4 Pro) 1TB 4K',
+                subtitle: '1TB Storage • 1x DualShock 4 Pad • Quiet Fan',
+                category: 'consoles',
+                categoryLabel: 'Gaming Consoles',
+                price: 3750,
+                oldPrice: 4150,
+                discount: '-10%',
+                flashDeal: false,
+                unitsLeft: 4,
+                inStock: true,
+                rating: 4.8,
+                reviews: 41,
+                warranty: 'Serviced & Thermal-Tested + 30-Day Warranty',
+                specs: [
+                    '1TB Hard Drive — holds 20+ full games',
+                    'Includes 1x Wireless DualShock 4 Controller & Cables',
+                    'Clean internal cooling & quiet fan performance',
+                    '4K Enhanced visuals for FIFA/EA FC, GTA V & COD'
+                ],
+                svg: SVGS.ps4
+            },
+            {
+                id: 'xbox-series-s-360',
+                title: 'Xbox Series S 512GB Digital Console',
+                subtitle: 'Next-Gen 120FPS • Compact White • 1x Pad',
+                category: 'consoles',
+                categoryLabel: 'Gaming Consoles',
+                price: 4400,
+                oldPrice: 4850,
+                discount: '-9%',
+                flashDeal: false,
+                unitsLeft: 3,
+                inStock: true,
+                rating: 4.9,
+                reviews: 17,
+                warranty: 'Tested In-Store + 30-Day Warranty',
+                specs: [
+                    '512GB Custom NVMe SSD with Quick Resume',
+                    'Includes 1x Xbox Wireless Controller & High-Speed HDMI',
+                    'Ultra-compact footprint ideal for campus hostel rooms',
+                    'Ready for Game Pass & EA Sports FC'
+                ],
+                svg: SVGS.xbox
+            },
+            {
+                id: 'dualshock-4-pad',
+                title: 'PS4 DualShock 4 Wireless Controller',
+                subtitle: 'Precision Analog Sticks • Touchpad • Jet Black',
+                category: 'controllers',
+                categoryLabel: 'Controllers & Audio',
+                price: 380,
+                oldPrice: 450,
+                discount: '-16%',
+                flashDeal: false,
+                unitsLeft: 12,
+                inStock: true,
+                rating: 4.7,
+                reviews: 63,
+                warranty: 'Tested Buttons & Battery + 14-Day Exchange',
+                specs: [
+                    'Responsive dual analog sticks & crisp D-pad',
+                    'Built-in light bar, speaker & stereo headset jack',
+                    'Includes Micro-USB charging cable',
+                    'Works seamlessly on PS4, PC & Android/iOS'
+                ],
+                svg: SVGS.controller
+            },
+            {
+                id: 'hp-65w-bluepin-charger',
+                title: 'Original HP 65W Blue-Pin / USB-C Charger',
+                subtitle: '19.5V 3.33A • Surge Protected • Power Cord Included',
+                category: 'accessories',
+                categoryLabel: 'Accessories & Storage',
+                price: 260,
+                oldPrice: 320,
+                discount: '-19%',
+                flashDeal: false,
+                unitsLeft: 15,
+                inStock: true,
+                rating: 4.9,
+                reviews: 58,
+                warranty: '60-Day Replacement Warranty',
+                specs: [
+                    'Stable voltage output protects laptop motherboard & battery',
+                    'Available in Blue-Pin (4.5mm), Big-Pin & 65W Type-C',
+                    'Includes heavy-duty 3-pin UK/Ghana power cable',
+                    'Tested live on your laptop before pickup or delivery'
+                ],
+                svg: SVGS.charger
+            },
+            {
+                id: 'wireless-mouse-backpack-combo',
+                title: 'Silent Wireless Mouse + Padded Laptop Bag',
+                subtitle: 'Fits 13"–15.6" Laptops • 2.4GHz USB Nano Receiver',
+                category: 'accessories',
+                categoryLabel: 'Accessories & Storage',
+                price: 290,
+                oldPrice: 350,
+                discount: '-17%',
+                flashDeal: false,
+                unitsLeft: 11,
+                inStock: true,
+                rating: 4.8,
+                reviews: 34,
+                warranty: '30-Day Store Guarantee',
+                specs: [
+                    'Water-resistant padded laptop compartment (up to 15.6")',
+                    'Ergonomic silent-click 2.4GHz wireless optical mouse',
+                    'Extra pockets for charger, notebook & flash drives',
+                    'Great value student starter bundle'
+                ],
+                svg: SVGS.backpack
+            }
+        ];
+
+        /**
+         * Storefront Reactive State
+         */
+        let state = {
+            category: 'all',
+            searchQuery: '',
+            sortBy: 'featured',
+            inStockOnly: false,
+            flashDealsOnly: false,
+            wishlistOnly: false,
+            wishlist: [],
+            cart: [], // [{ id, qty }]
+            currentSlide: 0,
+            qvProductId: null,
+            qvQty: 1
+        };
+
+        /**
+         * Initialize Storefront on Load
+         */
+        document.addEventListener('DOMContentLoaded', () => {
+            document.getElementById('footer-year').textContent = new Date().getFullYear();
+
+            // Load persisted wishlist/cart if available
+            try {
+                const savedCart = JSON.parse(localStorage.getItem('trinity_cart_v1'));
+                const savedWish = JSON.parse(localStorage.getItem('trinity_wish_v1'));
+                if (Array.isArray(savedCart)) state.cart = savedCart;
+                if (Array.isArray(savedWish)) state.wishlist = savedWish;
+            } catch (e) {}
+
+            renderFlashDeals();
+            renderCatalog();
+            updateHeaderBadges();
+            renderCart();
+            startFlashCountdown();
+            startHeroAutoplay();
+            bindEvents();
+        });
+
+        /**
+         * Format Ghana Cedi Currency
+         */
+        function formatGHS(amount) {
+            return 'GH₵ ' + Number(amount).toLocaleString('en-GH');
+        }
+
+        /**
+         * Bind Search, Filters, Sort & Forms
+         */
+        function bindEvents() {
+            const headerForm = document.getElementById('header-search-form');
+            const headerInput = document.getElementById('header-search-input');
+            const mobileInput = document.getElementById('mobile-search-input');
+            const headerCatSelect = document.getElementById('header-category-select');
+            const clearBtn = document.getElementById('clear-search-btn');
+
+            headerForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                state.searchQuery = headerInput.value.trim();
+                state.category = headerCatSelect.value;
+                state.flashDealsOnly = false;
+                state.wishlistOnly = false;
+                syncPillUI();
+                renderCatalog();
+                scrollToSection('catalog-section');
+            });
+
+            headerInput.addEventListener('input', () => {
+                state.searchQuery = headerInput.value.trim();
+                mobileInput.value = headerInput.value;
+                clearBtn.classList.toggle('hidden', !state.searchQuery);
+                renderCatalog();
+            });
+
+            mobileInput.addEventListener('input', () => {
+                state.searchQuery = mobileInput.value.trim();
+                headerInput.value = mobileInput.value;
+                clearBtn.classList.toggle('hidden', !state.searchQuery);
+                renderCatalog();
+            });
+
+            headerCatSelect.addEventListener('change', () => {
+                state.category = headerCatSelect.value;
+                state.flashDealsOnly = false;
+                state.wishlistOnly = false;
+                syncPillUI();
+                renderCatalog();
+            });
+
+            // Category Pills
+            document.querySelectorAll('.catalog-pill').forEach(btn => {
+                btn.addEventListener('click', () => {
+                    state.category = btn.dataset.cat;
+                    state.flashDealsOnly = false;
+                    state.wishlistOnly = false;
+                    document.getElementById('header-category-select').value = state.category;
+                    syncPillUI();
+                    renderCatalog();
+                });
+            });
+
+            // In Stock Toggle
+            document.getElementById('in-stock-toggle').addEventListener('change', (e) => {
+                state.inStockOnly = e.target.checked;
+                renderCatalog();
+            });
+
+            // Sort Select
+            document.getElementById('sort-select').addEventListener('change', (e) => {
+                state.sortBy = e.target.value;
+                renderCatalog();
+            });
+
+            // Repair Ticket Form Submit
+            document.getElementById('repair-ticket-form').addEventListener('submit', (e) => {
+                e.preventDefault();
+                const service = document.getElementById('repair-service-type').value;
+                const name = document.getElementById('repair-customer-name').value.trim();
+                const model = document.getElementById('repair-device-model').value.trim();
+                const issue = document.getElementById('repair-issue-notes').value.trim();
+                const ticketId = 'TCL-REP-' + Math.floor(1000 + Math.random() * 9000);
+
+                const receiptText = [
+                    `TRINITY COMPUTER LAB — EXPRESS REPAIR TICKET`,
+                    `Ticket ID: ${ticketId}`,
+                    `----------------------------------------`,
+                    `Customer: ${name}`,
+                    `Service: ${service}`,
+                    `Device: ${model}`,
+                    `Notes: ${issue || 'Diagnostic check requested'}`,
+                    `----------------------------------------`,
+                    `Location: Campus Main Road, Gomoa East`
+                ].join('\n');
+
+                closeRepairModal();
+                openReceiptModal(
+                    'Repair Ticket Generated!',
+                    'Send this service ticket to our WhatsApp desk to confirm your bench slot.',
+                    receiptText
+                );
+            });
+
+            // Escape key closes modals
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'Escape') {
+                    closeQuickView();
+                    closeCartDrawer();
+                    closeRepairModal();
+                    closeReceiptModal();
+                }
+            });
+        }
+
+        /**
+         * Render Flash Sales Strip (4 Top Deals)
+         */
+        function renderFlashDeals() {
+            const container = document.getElementById('flash-deals-grid');
+            const deals = PRODUCTS.filter(p => p.flashDeal).slice(0, 4);
+
+            container.innerHTML = deals.map(p => {
+                const stockPct = Math.min(100, Math.max(18, p.unitsLeft * 10));
+                return `
+                <article class="group bg-white rounded-2xl border border-slate-200/80 hover:border-retail-500/60 hover:shadow-card-hover p-4 flex flex-col justify-between transition-all">
+                    <div>
+                        <div class="relative bg-canvas rounded-xl h-40 flex items-center justify-center mb-3 cursor-pointer" onclick="openQuickView('${p.id}')">
+                            <span class="absolute top-2.5 left-2.5 px-2 py-0.5 rounded-md bg-retail-500 text-white text-[11px] font-extrabold">
+                                ${p.discount}
+                            </span>
+                            <span class="absolute top-2.5 right-2.5 px-2 py-0.5 rounded-md bg-navy-900 text-white text-[10px] font-bold uppercase">
+                                Hot Deal
+                            </span>
+                            <div class="group-hover:scale-105 transition-transform">${p.svg}</div>
+                        </div>
+
+                        <h3 onclick="openQuickView('${p.id}')" class="text-sm font-bold text-navy-900 hover:text-retail-600 line-clamp-1 cursor-pointer">${p.title}</h3>
+                        <p class="text-xs text-slate-500 line-clamp-1 mt-0.5">${p.subtitle}</p>
+
+                        <div class="mt-2.5 flex items-baseline gap-2">
+                            <span class="text-base font-extrabold text-navy-900">${formatGHS(p.price)}</span>
+                            <span class="text-xs text-slate-400 line-through">${formatGHS(p.oldPrice)}</span>
+                        </div>
+
+                        <!-- Stock Progress Bar -->
+                        <div class="mt-2.5">
+                            <div class="flex justify-between text-[11px] font-semibold text-slate-600 mb-1">
+                                <span>${p.unitsLeft} units left</span>
+                                <span class="text-retail-600">Fast Selling</span>
+                            </div>
+                            <div class="w-full h-1.5 rounded-full bg-slate-100 overflow-hidden">
+                                <div class="h-full rounded-full bg-retail-500" style="width: ${stockPct}%"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button type="button" onclick="addToCart('${p.id}', 1)"
+                            class="mt-4 w-full py-2.5 px-3 rounded-xl bg-retail-500 hover:bg-retail-600 text-white text-xs font-extrabold uppercase tracking-wider transition-colors cursor-pointer">
+                        Add to Cart
+                    </button>
+                </article>`;
+            }).join('');
+        }
+
+        /**
+         * Render Main Filtered & Sorted Product Catalog Grid
+         */
+        function renderCatalog() {
+            const grid = document.getElementById('main-product-grid');
+            const emptyState = document.getElementById('empty-catalog-state');
+            const resultCount = document.getElementById('catalog-result-count');
+            const resetLink = document.getElementById('reset-filters-link');
+
+            let list = [...PRODUCTS];
+
+            if (state.category !== 'all') {
+                list = list.filter(p => p.category === state.category);
+            }
+            if (state.flashDealsOnly) {
+                list = list.filter(p => p.flashDeal);
+            }
+            if (state.wishlistOnly) {
+                list = list.filter(p => state.wishlist.includes(p.id));
+            }
+            if (state.inStockOnly) {
+                list = list.filter(p => p.inStock);
+            }
+            if (state.searchQuery) {
+                const q = state.searchQuery.toLowerCase();
+                list = list.filter(p =>
+                    p.title.toLowerCase().includes(q) ||
+                    p.subtitle.toLowerCase().includes(q) ||
+                    p.categoryLabel.toLowerCase().includes(q)
+                );
+            }
+
+            if (state.sortBy === 'price-asc') {
+                list.sort((a, b) => a.price - b.price);
+            } else if (state.sortBy === 'price-desc') {
+                list.sort((a, b) => b.price - a.price);
+            }
+
+            const hasActiveFilter = state.category !== 'all' || state.searchQuery || state.inStockOnly || state.flashDealsOnly || state.wishlistOnly;
+            resetLink.classList.toggle('hidden', !hasActiveFilter);
+
+            let labelText = `Showing ${list.length} product${list.length === 1 ? '' : 's'}`;
+            if (state.wishlistOnly) labelText += ' in your Saved Wishlist';
+            else if (state.flashDealsOnly) labelText += ' in Flash Deals';
+            else if (state.searchQuery) labelText += ` for "${state.searchQuery}"`;
+            resultCount.textContent = labelText;
+
+            if (list.length === 0) {
+                grid.innerHTML = '';
+                emptyState.classList.remove('hidden');
+                return;
+            }
+
+            emptyState.classList.add('hidden');
+
+            grid.innerHTML = list.map(p => {
+                const isWished = state.wishlist.includes(p.id);
+                return `
+                <article class="group bg-white rounded-2xl border border-slate-200/80 hover:border-slate-300 hover:shadow-card-hover p-4 flex flex-col justify-between transition-all">
+                    <div>
+                        <!-- Clean Product Image Canvas -->
+                        <div class="relative bg-canvas rounded-xl h-44 flex items-center justify-center mb-3.5 cursor-pointer" onclick="openQuickView('${p.id}')">
+                            ${p.discount ? `<span class="absolute top-2.5 left-2.5 px-2 py-0.5 rounded-md bg-retail-50 text-retail-600 border border-retail-500/20 text-[11px] font-extrabold">${p.discount}</span>` : ''}
+                            <button type="button" onclick="event.stopPropagation(); toggleWishlist('${p.id}')" aria-label="Save item"
+                                    class="absolute top-2.5 right-2.5 w-8 h-8 rounded-full bg-white shadow-xs border border-slate-200/70 flex items-center justify-center ${isWished ? 'text-rose-500' : 'text-slate-400 hover:text-rose-500'} transition-colors cursor-pointer">
+                                <svg class="w-4 h-4 ${isWished ? 'fill-current' : ''}" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                                </svg>
+                            </button>
+                            <div class="group-hover:scale-105 transition-transform">${p.svg}</div>
+                        </div>
+
+                        <!-- Title & Short Spec Subtitle -->
+                        <h3 onclick="openQuickView('${p.id}')" class="text-sm font-bold text-navy-900 hover:text-retail-600 line-clamp-1 cursor-pointer">
+                            ${p.title}
+                        </h3>
+                        <p class="text-xs text-slate-500 line-clamp-1 mt-0.5">${p.subtitle}</p>
+
+                        <!-- Ghana Cedi Price -->
+                        <div class="mt-2.5 flex items-baseline gap-2">
+                            <span class="text-base font-extrabold text-navy-900">${formatGHS(p.price)}</span>
+                            ${p.oldPrice ? `<span class="text-xs text-slate-400 line-through">${formatGHS(p.oldPrice)}</span>` : ''}
+                        </div>
+
+                        <!-- Star Rating & Review Count -->
+                        <div class="mt-1.5 flex items-center gap-1.5 text-xs">
+                            <span class="text-amber-500 font-bold">★★★★★</span>
+                            <span class="font-semibold text-slate-700">${p.rating.toFixed(1)}</span>
+                            <span class="text-slate-400">(${p.reviews})</span>
+                        </div>
+                    </div>
+
+                    <!-- Two Clear Actions: Add to Cart & Quick View -->
+                    <div class="mt-4 pt-3 border-t border-slate-100 flex items-center gap-2">
+                        <button type="button" onclick="addToCart('${p.id}', 1)"
+                                class="flex-1 py-2.5 px-3 rounded-xl bg-retail-500 hover:bg-retail-600 text-white text-xs font-extrabold transition-colors cursor-pointer">
+                            Add to Cart
+                        </button>
+                        <button type="button" onclick="openQuickView('${p.id}')"
+                                class="py-2.5 px-3 rounded-xl bg-canvas hover:bg-navy-900 text-navy-900 hover:text-white border border-slate-200 text-xs font-bold transition-colors cursor-pointer">
+                            Quick View
+                        </button>
+                    </div>
+                </article>`;
+            }).join('');
+        }
+
+        /**
+         * Sync Category Pill Active Styles
+         */
+        function syncPillUI() {
+            document.querySelectorAll('.catalog-pill').forEach(btn => {
+                const active = !state.flashDealsOnly && !state.wishlistOnly && btn.dataset.cat === state.category;
+                btn.classList.toggle('active', active);
+                btn.classList.toggle('bg-navy-900', active);
+                btn.classList.toggle('text-white', active);
+                btn.classList.toggle('bg-canvas', !active);
+                btn.classList.toggle('text-slate-700', !active);
+            });
+        }
+
+        /**
+         * Department Navigation Helper
+         */
+        function selectDepartment(cat) {
+            state.category = cat;
+            state.flashDealsOnly = false;
+            state.wishlistOnly = false;
+            document.getElementById('header-category-select').value = cat;
+            syncPillUI();
+            renderCatalog();
+            scrollToSection('catalog-section');
+        }
+
+        function filterFlashDealsOnly() {
+            state.category = 'all';
+            state.flashDealsOnly = true;
+            state.wishlistOnly = false;
+            syncPillUI();
+            renderCatalog();
+            scrollToSection('catalog-section');
+        }
+
+        function toggleWishlistFilter() {
+            state.wishlistOnly = !state.wishlistOnly;
+            state.flashDealsOnly = false;
+            syncPillUI();
+            renderCatalog();
+            scrollToSection('catalog-section');
+        }
+
+        function clearSearchInput() {
+            state.searchQuery = '';
+            document.getElementById('header-search-input').value = '';
+            document.getElementById('mobile-search-input').value = '';
+            document.getElementById('clear-search-btn').classList.add('hidden');
+            renderCatalog();
+        }
+
+        function resetStoreFilters() {
+            state.category = 'all';
+            state.searchQuery = '';
+            state.sortBy = 'featured';
+            state.inStockOnly = false;
+            state.flashDealsOnly = false;
+            state.wishlistOnly = false;
+
+            document.getElementById('header-search-input').value = '';
+            document.getElementById('mobile-search-input').value = '';
+            document.getElementById('clear-search-btn').classList.add('hidden');
+            document.getElementById('header-category-select').value = 'all';
+            document.getElementById('in-stock-toggle').checked = false;
+            document.getElementById('sort-select').value = 'featured';
+
+            syncPillUI();
+            renderCatalog();
+        }
+
+        /**
+         * Wishlist Toggle & Persistence
+         */
+        function toggleWishlist(productId) {
+            const idx = state.wishlist.indexOf(productId);
+            if (idx === -1) {
+                state.wishlist.push(productId);
+                showToast('Saved to your wishlist');
+            } else {
+                state.wishlist.splice(idx, 1);
+                showToast('Removed from wishlist');
+            }
+            try { localStorage.setItem('trinity_wish_v1', JSON.stringify(state.wishlist)); } catch (e) {}
+            updateHeaderBadges();
+            renderCatalog();
+        }
+
+        /**
+         * Shopping Cart Operations
+         */
+        function addToCart(productId, qty = 1) {
+            const existing = state.cart.find(item => item.id === productId);
+            if (existing) {
+                existing.qty += qty;
+            } else {
+                state.cart.push({ id: productId, qty });
+            }
+            persistAndRefreshCart();
+            const prod = PRODUCTS.find(p => p.id === productId);
+            showToast(`Added "${prod.title}" to cart`);
+        }
+
+        function updateCartQty(productId, delta) {
+            const idx = state.cart.findIndex(item => item.id === productId);
+            if (idx === -1) return;
+            state.cart[idx].qty += delta;
+            if (state.cart[idx].qty <= 0) {
+                state.cart.splice(idx, 1);
+            }
+            persistAndRefreshCart();
+        }
+
+        function removeFromCart(productId) {
+            state.cart = state.cart.filter(item => item.id !== productId);
+            persistAndRefreshCart();
+        }
+
+        function persistAndRefreshCart() {
+            try { localStorage.setItem('trinity_cart_v1', JSON.stringify(state.cart)); } catch (e) {}
+            updateHeaderBadges();
+            renderCart();
+        }
+
+        function updateHeaderBadges() {
+            const totalQty = state.cart.reduce((sum, item) => sum + item.qty, 0);
+            document.getElementById('cart-badge').textContent = totalQty;
+            document.getElementById('wishlist-badge').textContent = state.wishlist.length;
+        }
+
+        function renderCart() {
+            const emptyView = document.getElementById('empty-cart-view');
+            const listView = document.getElementById('cart-items-list');
+            const checkoutSection = document.getElementById('cart-checkout-section');
+            const footer = document.getElementById('cart-footer');
+            const countLabel = document.getElementById('drawer-cart-count');
+
+            const totalItems = state.cart.reduce((sum, i) => sum + i.qty, 0);
+            countLabel.textContent = totalItems;
+
+            if (state.cart.length === 0) {
+                emptyView.classList.remove('hidden');
+                listView.classList.add('hidden');
+                checkoutSection.classList.add('hidden');
+                footer.classList.add('hidden');
+                return;
+            }
+
+            emptyView.classList.add('hidden');
+            listView.classList.remove('hidden');
+            checkoutSection.classList.remove('hidden');
+            footer.classList.remove('hidden');
+
+            let subtotal = 0;
+
+            listView.innerHTML = state.cart.map(entry => {
+                const p = PRODUCTS.find(prod => prod.id === entry.id);
+                if (!p) return '';
+                const lineTotal = p.price * entry.qty;
+                subtotal += lineTotal;
+
+                return `
+                <div class="flex items-center gap-3 p-3 rounded-2xl bg-canvas border border-slate-200/80">
+                    <div class="w-14 h-14 rounded-xl bg-white flex items-center justify-center shrink-0 border border-slate-100 overflow-hidden">
+                        <div class="scale-50 origin-center">${p.svg}</div>
+                    </div>
+                    <div class="flex-1 min-w-0">
+                        <h4 class="text-xs font-bold text-navy-900 truncate">${p.title}</h4>
+                        <p class="text-xs font-extrabold text-retail-600 mt-0.5">${formatGHS(p.price)}</p>
+                        <div class="mt-2 flex items-center gap-2">
+                            <button type="button" onclick="updateCartQty('${p.id}', -1)" class="w-6 h-6 rounded-lg bg-white border border-slate-200 text-xs font-bold hover:bg-slate-100 cursor-pointer">-</button>
+                            <span class="text-xs font-extrabold text-navy-900 w-4 text-center">${entry.qty}</span>
+                            <button type="button" onclick="updateCartQty('${p.id}', 1)" class="w-6 h-6 rounded-lg bg-white border border-slate-200 text-xs font-bold hover:bg-slate-100 cursor-pointer">+</button>
+                        </div>
+                    </div>
+                    <div class="text-right">
+                        <button type="button" onclick="removeFromCart('${p.id}')" class="text-xs text-slate-400 hover:text-rose-600 font-bold cursor-pointer" title="Remove">&times;</button>
+                        <p class="text-xs font-extrabold text-navy-900 mt-4">${formatGHS(lineTotal)}</p>
+                    </div>
+                </div>`;
+            }).join('');
+
+            const selectedRadio = document.querySelector('input[name="delivery-option"]:checked');
+            const deliveryFee = selectedRadio ? Number(selectedRadio.value) : 0;
+            const grandTotal = subtotal + deliveryFee;
+
+            document.getElementById('cart-subtotal').textContent = formatGHS(subtotal);
+            document.getElementById('cart-delivery-fee').textContent = deliveryFee === 0 ? 'FREE' : formatGHS(deliveryFee);
+            document.getElementById('cart-grand-total').textContent = formatGHS(grandTotal);
+        }
+
+        /**
+         * Build Itemized Order Summary String
+         */
+        function buildOrderSummary(orderId) {
+            const name = document.getElementById('checkout-name').value.trim() || 'Campus / Retail Customer';
+            const phone = document.getElementById('checkout-phone').value.trim() || 'Not provided';
+            const location = document.getElementById('checkout-location').value.trim() || 'Gomoa East / Campus';
+            const selectedRadio = document.querySelector('input[name="delivery-option"]:checked');
+            const deliveryLabel = selectedRadio ? selectedRadio.dataset.label : 'Campus Pickup';
+            const deliveryFee = selectedRadio ? Number(selectedRadio.value) : 0;
+
+            let subtotal = 0;
+            const itemLines = state.cart.map((entry, idx) => {
+                const p = PRODUCTS.find(prod => prod.id === entry.id);
+                const lineTotal = p.price * entry.qty;
+                subtotal += lineTotal;
+                return `${idx + 1}. ${p.title} x${entry.qty} — ${formatGHS(lineTotal)}`;
+            });
+
+            const grandTotal = subtotal + deliveryFee;
+
+            return [
+                `TRINITY COMPUTER LAB — ORDER RECEIPT`,
+                `Order ID: ${orderId}`,
+                `----------------------------------------`,
+                ...itemLines,
+                `----------------------------------------`,
+                `Subtotal: ${formatGHS(subtotal)}`,
+                `Delivery (${deliveryLabel}): ${deliveryFee === 0 ? 'FREE' : formatGHS(deliveryFee)}`,
+                `TOTAL PAYABLE: ${formatGHS(grandTotal)}`,
+                `----------------------------------------`,
+                `Customer: ${name}`,
+                `Phone: ${phone}`,
+                `Location: ${location}`
+            ].join('\n');
+        }
+
+        function checkoutViaWhatsApp() {
+            if (state.cart.length === 0) return;
+            const orderId = 'TCL-' + Math.floor(10000 + Math.random() * 90000);
+            const summary = buildOrderSummary(orderId);
+            closeCartDrawer();
+            openReceiptModal(
+                'WhatsApp Order Ready!',
+                'Click "Open WhatsApp Now" to send your itemized order directly to our sales counter.',
+                summary
+            );
+        }
+
+        function placePayOnDeliveryOrder() {
+            if (state.cart.length === 0) return;
+            const orderId = 'TCL-POD-' + Math.floor(10000 + Math.random() * 90000);
+            const summary = buildOrderSummary(orderId) + `\nPayment Method: Pay on Delivery / Campus Pickup`;
+            state.cart = [];
+            persistAndRefreshCart();
+            closeCartDrawer();
+            openReceiptModal(
+                `Pay-on-Delivery Confirmed (${orderId})`,
+                'Your order has been logged! You can also send a copy to WhatsApp for faster dispatch tracking.',
+                summary
+            );
+        }
+
+        /**
+         * Quick-View Modal Controls
+         */
+        function openQuickView(productId) {
+            const p = PRODUCTS.find(prod => prod.id === productId);
+            if (!p) return;
+
+            state.qvProductId = p.id;
+            state.qvQty = 1;
+
+            document.getElementById('qv-badge').textContent = p.flashDeal ? 'Flash Sale Deal' : 'Verified Stock';
+            document.getElementById('qv-category').textContent = p.categoryLabel;
+            document.getElementById('qv-title').textContent = p.title;
+            document.getElementById('qv-rating').textContent = `★★★★★ ${p.rating.toFixed(1)}`;
+            document.getElementById('qv-reviews').textContent = `(${p.reviews} verified reviews)`;
+            document.getElementById('qv-price').textContent = formatGHS(p.price);
+            document.getElementById('qv-old-price').textContent = p.oldPrice ? formatGHS(p.oldPrice) : '';
+            document.getElementById('qv-discount').textContent = p.discount || '';
+            document.getElementById('qv-discount').classList.toggle('hidden', !p.discount);
+            document.getElementById('qv-warranty').textContent = p.warranty;
+            document.getElementById('qv-qty').textContent = '1';
+            document.getElementById('qv-svg-container').innerHTML = `<div class="scale-125">${p.svg}</div>`;
+
+            document.getElementById('qv-specs-list').innerHTML = p.specs.map(s => `
+                <li class="flex items-start gap-2">
+                    <span class="text-retail-500 font-bold">&bull;</span>
+                    <span>${s}</span>
+                </li>
+            `).join('');
+
+            document.getElementById('qv-add-cart-btn').onclick = () => {
+                addToCart(p.id, state.qvQty);
+                closeQuickView();
+            };
+
+            document.getElementById('qv-whatsapp-btn').onclick = () => {
+                const msg = `Hello Trinity Computer Lab! I want to order:\n• ${p.title} (Qty: ${state.qvQty}) — ${formatGHS(p.price * state.qvQty)}\nIs it available for pickup/delivery today?`;
+                closeQuickView();
+                openDirectWhatsApp(msg);
+            };
+
+            const modal = document.getElementById('quick-view-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function adjustQvQty(delta) {
+            state.qvQty = Math.max(1, state.qvQty + delta);
+            document.getElementById('qv-qty').textContent = state.qvQty;
+        }
+
+        function closeQuickView() {
+            const modal = document.getElementById('quick-view-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        /**
+         * Cart Drawer Open/Close
+         */
+        function openCartDrawer() {
+            renderCart();
+            document.getElementById('cart-drawer-backdrop').classList.remove('hidden');
+            document.getElementById('cart-drawer').classList.remove('translate-x-full');
+        }
+
+        function closeCartDrawer() {
+            document.getElementById('cart-drawer-backdrop').classList.add('hidden');
+            document.getElementById('cart-drawer').classList.add('translate-x-full');
+        }
+
+        /**
+         * Repair Modal Controls
+         */
+        function openRepairModal() {
+            const modal = document.getElementById('repair-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeRepairModal() {
+            const modal = document.getElementById('repair-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        /**
+         * Universal Receipt / WhatsApp Launch Modal
+         */
+        function openReceiptModal(title, subtitle, bodyText) {
+            document.getElementById('receipt-modal-title').textContent = title;
+            document.getElementById('receipt-modal-subtitle').textContent = subtitle;
+            document.getElementById('receipt-modal-body').textContent = bodyText;
+            document.getElementById('receipt-whatsapp-link').href = `https://wa.me/${WHATSAPP_PHONE}?text=${encodeURIComponent(bodyText)}`;
+
+            const modal = document.getElementById('receipt-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeReceiptModal() {
+            const modal = document.getElementById('receipt-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        function openDirectWhatsApp(message) {
+            openReceiptModal(
+                'Chat on WhatsApp',
+                'Tap "Open WhatsApp Now" to start your conversation with Trinity Computer Lab.',
+                message
+            );
+        }
+
+        function showInfoPolicy(title, text) {
+            openReceiptModal(title, 'Trinity Computer Lab Ghana — Customer Policy', text);
+        }
+
+        function copyReceiptText() {
+            const text = document.getElementById('receipt-modal-body').textContent;
+            const temp = document.createElement('textarea');
+            temp.value = text;
+            temp.style.position = 'fixed';
+            temp.style.left = '-9999px';
+            document.body.appendChild(temp);
+            temp.select();
+            document.execCommand('copy');
+            document.body.removeChild(temp);
+
+            const btn = document.getElementById('receipt-copy-btn');
+            btn.textContent = 'Copied!';
+            setTimeout(() => { btn.textContent = 'Copy Receipt'; }, 2000);
+        }
+
+        /**
+         * Hero Carousel Controls
+         */
+        function goToSlide(index) {
+            const slides = document.querySelectorAll('.hero-slide');
+            const dots = document.querySelectorAll('.hero-dot');
+            state.currentSlide = (index + slides.length) % slides.length;
+
+            slides.forEach((s, i) => s.classList.toggle('hidden', i !== state.currentSlide));
+            dots.forEach((d, i) => {
+                d.classList.toggle('w-7', i === state.currentSlide);
+                d.classList.toggle('bg-retail-500', i === state.currentSlide);
+                d.classList.toggle('w-2', i !== state.currentSlide);
+                d.classList.toggle('bg-slate-600', i !== state.currentSlide);
+            });
+        }
+
+        function nextSlide() { goToSlide(state.currentSlide + 1); }
+        function prevSlide() { goToSlide(state.currentSlide - 1); }
+
+        function startHeroAutoplay() {
+            setInterval(() => {
+                nextSlide();
+            }, 6000);
+        }
+
+        /**
+         * Flash Deals Live Countdown Timer
+         */
+        function startFlashCountdown() {
+            let remainingSeconds = 4 * 3600 + 28 * 60 + 15;
+            const timerEl = document.getElementById('flash-timer');
+
+            setInterval(() => {
+                if (remainingSeconds <= 0) remainingSeconds = 4 * 3600;
+                remainingSeconds--;
+                const h = String(Math.floor(remainingSeconds / 3600)).padStart(2, '0');
+                const m = String(Math.floor((remainingSeconds % 3600) / 60)).padStart(2, '0');
+                const s = String(remainingSeconds % 60).padStart(2, '0');
+                timerEl.textContent = `${h}h : ${m}m : ${s}s`;
+            }, 1000);
+        }
+
+        /**
+         * Toast & Smooth Scroll Helpers
+         */
+        let toastTimeout;
+        function showToast(msg) {
+            const toast = document.getElementById('store-toast');
+            document.getElementById('store-toast-text').textContent = msg;
+            toast.classList.remove('hidden');
+            toast.classList.add('flex');
+            clearTimeout(toastTimeout);
+            toastTimeout = setTimeout(() => {
+                toast.classList.add('hidden');
+                toast.classList.remove('flex');
+            }, 2400);
+        }
+
+        function scrollToSection(id) {
+            const el = document.getElementById(id);
+            if (el) el.scrollIntoView({ behavior: 'smooth' });
+        }
+    </script>
+</body>
+</html>
